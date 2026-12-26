@@ -1,0 +1,1141 @@
+[
+ {
+  "name": "Lazeez Restaurant",
+  "hi": "लज़ीज़ रेस्टोरेंट",
+  "aka": "La-zeez; user's 'Lajj'",
+  "kind": "restaurant",
+  "lat": 24.04018,
+  "lon": 84.06122,
+  "x": -207.6,
+  "z": -57.6,
+  "addr": "Engineering Road, Panch Muhan",
+  "floors": 3,
+  "wall": "#d9d4cb",
+  "trim": "#7a4a2c",
+  "sign": {
+   "text": "LAZEEZ RESTAURANT",
+   "bg": "#7a4a2c",
+   "fg": "#f2f0ea"
+  },
+  "look": "Street View Jun 2026. West side of the road, faces east across to Shree Jinwaram Hotel. One long fascia over the ground floor: the wide left part is maroon with gold edging and big white raised letters NAWAB PARKER; the narrow right end is brown, with white raised letters LAZEEZ over a smaller RESTAURANT. LAZEEZ also runs down a dark maroon pillar in upright letters. Steps, grey shutters, a dark blue Hotel Abhinandan board in the doorway. Above: weathered white floors with curved balconies and brick-red pierced railings, big silver air ducts, tangle of wires. Older listing photo: whole fascia maroon with white LA-ZEEZ, 'Pure Veg Restaurant'. Two dining levels.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture",
+   "https://yappe.in/jharkhand/medininagar/lazeez-restaurant/93687"
+  ]
+ },
+ {
+  "name": "Shree Jinwaram Hotel",
+  "hi": "श्री जिनवरम होटल",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.0402,
+  "lon": 84.0614,
+  "x": -189.3,
+  "z": -59.9,
+  "addr": "Engineering Road, near Panch Muhan Chowk",
+  "floors": 3,
+  "wall": "#dcd8cf",
+  "trim": "#1f9a94",
+  "sign": {
+   "text": "Shree Jinwaram Hotel",
+   "bg": "#6b5344",
+   "fg": "#efe6d2"
+  },
+  "look": "Street View Jun 2026. East side, faces west, opposite Lazeez. Off-white upper wall, teal-green beams and shop frames, a big half-round window with bright yellow-green frame and a smaller arched one, long brown board with cream letters, shops below (blue cloth-shop board), brown and cream chequered tile footpath. Blue sheet on the roof.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Citi Style",
+  "hi": "सिटी स्टाइल",
+  "aka": "",
+  "kind": "mall",
+  "lat": 24.039895,
+  "lon": 84.061727,
+  "x": -156.0,
+  "z": -26.0,
+  "addr": "Dharmshala Road, opposite SBI, Panch Muhan side",
+  "floors": 3,
+  "wall": "#24408f",
+  "trim": "#c8202f",
+  "sign": {
+   "text": "CITI STYLE",
+   "bg": "#24408f",
+   "fg": "#f2b21c"
+  },
+  "look": "Street-level panorama of Jul 2021. Faces north-west to the road. Royal blue frame, two wide shop windows with dummies upstairs, big yellow raised letters CITI STYLE over the entrance and सिटी स्टाइल above, red panel at the top with a yellow CITI STYLE block, 'The Ultimate Family Store'. Wide steps, long row of motorbikes.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Style Baazar",
+  "hi": "स्टाइल बाज़ार",
+  "aka": "",
+  "kind": "mall",
+  "lat": 24.039976,
+  "lon": 84.061864,
+  "x": -142.0,
+  "z": -35.0,
+  "addr": "Dharmshala Road, next to Citi Style",
+  "floors": 4,
+  "wall": "#c8202f",
+  "trim": "#e9e4e2",
+  "sign": {
+   "text": "STYLE BAAZAR",
+   "bg": "#c8202f",
+   "fg": "#ffffff"
+  },
+  "look": "Street-level panorama of Jul 2021. Shares a wall with Citi Style, on its left as you face it. Red front with white bands, red-framed poster windows, white letters STYLE BAAZAR, स्टाईल बाजार strip below, black K-Lounge board over the ground floor.",
+  "seen": true,
+  "conf": "fair",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Hotel RDS",
+  "hi": "होटल आरडीएस",
+  "aka": "RDS Ramada",
+  "kind": "hotel",
+  "lat": 24.0425,
+  "lon": 84.067447,
+  "x": 426.0,
+  "z": -314.8,
+  "addr": "near Jail Hata Chowk, Sarvodaya Nagar",
+  "floors": 5,
+  "wall": "#5b3226",
+  "trim": "#3c4148",
+  "sign": {
+   "text": "HOTEL RDS",
+   "bg": "#4a2a20",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. Faces north. Tall block screened by pale grey-green upright slats in a brown frame, dark grey slate-panel side with a small HOTEL RDS sign; brown wood-look ground floor and flat canopy, potted palms. Left: brown gateway over the drive with large white HOTEL RDS letters and a red round logo, blue-grey iron gates, ribbed grey paving. Floor count is by eye.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture",
+   "https://yappe.in/jharkhand/medininagar/hotel-rds-ramada/760644"
+  ]
+ },
+ {
+  "name": "Hotel Jyotilok",
+  "hi": "होटल ज्योति लोक",
+  "aka": "Jyoti Lok; Tripti Restaurant",
+  "kind": "hotel",
+  "lat": 24.04103,
+  "lon": 84.065186,
+  "x": 196.0,
+  "z": -151.9,
+  "addr": "Old Bus Stand Road, next to Fashion City",
+  "floors": 4,
+  "wall": "#e6e6e3",
+  "trim": "#8a4038",
+  "sign": {
+   "text": "HOTEL JYOTILOK",
+   "bg": "#e9e2da",
+   "fg": "#c8281e"
+  },
+  "look": "Street View Jun 2026. Faces south-east. Blue mirror glass over all upper floors, white panel edges, raised maroon-brown frame round the middle strip. Ground floor is open parking behind white gate posts; over it an orange Kathi Nation board and a white one with red HOTEL JYOTILOK. Right: stone-clad wall with a grey board, HOTEL JYOTILOK in red and TRIPTI RESTAURANT in green; palms.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Hotel Sukrit",
+  "hi": "होटल सुकृत",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.040119,
+  "lon": 84.062678,
+  "x": -59.2,
+  "z": -50.9,
+  "addr": "Badi Masjid road, just west of Chhahmuhan",
+  "floors": 4,
+  "wall": "#e8e2d6",
+  "trim": "#c8452f",
+  "sign": {
+   "text": "HOTEL SUKRIT",
+   "bg": "#1f3f9a",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. South side, faces north. White and cream front with red-orange edges to every slab, deep open balconies with an outside staircase, round white drum-shaped projection near the top, several blue boards with white HOTEL SUKRIT and होटल सुकृत. Red steps and stalls below; white mosque minaret across the road.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Hotel Shivaay Blue",
+  "hi": "होटल शिवाय ब्लू",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.032159,
+  "lon": 84.06581,
+  "x": 259.5,
+  "z": 831.5,
+  "addr": "Nawatoli Road, near Chitragupta Mandir",
+  "floors": 4,
+  "wall": "#d5d8da",
+  "trim": "#6d3a30",
+  "sign": {
+   "text": "HOTEL SHIVAAY Blue",
+   "bg": "#a38b78",
+   "fg": "#e4ded4"
+  },
+  "look": "Panorama of Jan 2022 and listing photo. Rounded corner block raised on columns, white-grey bands between strips of dark glass, one brown-red upright strip, slanting steel fins on the roof; plain long wing with small windows behind. Entrance wall of thin beige-brown stone with raised metal letters, brown-red canopy, palms.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Vishal Mega Mart",
+  "hi": "विशाल मेगा मार्ट",
+  "aka": "",
+  "kind": "mall",
+  "lat": 24.033115,
+  "lon": 84.078383,
+  "x": 1538.8,
+  "z": 725.5,
+  "addr": "South Redma, near TVS showroom",
+  "floors": 5,
+  "wall": "#4b4d50",
+  "trim": "#eceef0",
+  "sign": {
+   "text": "VISHAL MEGA MART",
+   "bg": "#e2376f",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. Faces east. Dark grey panel block with full-width glass bands, white frame round the top floor. Long board: blue ends, pink-red middle, white VISHAL MEGA MART with a blue and red V, विशाल मेगा मार्ट on the right end. Wide dark steps, steel rails, big pink and cream paved forecourt, large tree to the right with a peach iron gate.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Domino's Pizza (K.P.J. Complex)",
+  "hi": "डोमिनोज़ पिज़्ज़ा",
+  "aka": "KPJ Complex; Food Monk Cafe",
+  "kind": "restaurant",
+  "lat": 24.04266,
+  "lon": 84.07664,
+  "x": 1361.4,
+  "z": -332.6,
+  "addr": "Rajhara-Daltonganj Road, Abadganj, opposite side from Satkar Bhawan",
+  "floors": 5,
+  "wall": "#3b4350",
+  "trim": "#dfe3e6",
+  "sign": {
+   "text": "Domino's",
+   "bg": "#2b3442",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. Faces east. K.P.J. Complex: about 5 storeys, blue glass upper front in a white frame, dark slate-panel strip on the left with K.P.J COMPLEX. SECOND SCHOOL coaching boards across the first floors. Long dark grey-blue band with white Domino's and red-blue tile logo at both ends. Black Food Monk Cafe front on the right, small palms, steps with steel rail, coconut seller on the forecourt.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Reliance SMART Bazaar",
+  "hi": "रिलायंस स्मार्ट बाज़ार",
+  "aka": "Reliance Smart Superstore",
+  "kind": "mall",
+  "lat": 24.04237,
+  "lon": 84.076548,
+  "x": 1352.1,
+  "z": -300.4,
+  "addr": "near old Income Tax Office, Abadganj",
+  "floors": 2,
+  "wall": "#d3202c",
+  "trim": "#ffffff",
+  "sign": {
+   "text": "SMART SUPERSTORE",
+   "bg": "#d3202c",
+   "fg": "#ffffff"
+  },
+  "look": "Listing photo of the opening. Bright red front, white SMART with the blue and white Reliance disc, wide first-floor window, red and white striped awning, steel rails. The pin is about 30 m back from the road behind a cream two-storey shop row, so the front was not found in Street View.",
+  "seen": true,
+  "conf": "fair",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "V-Mart",
+  "hi": "वी-मार्ट",
+  "aka": "",
+  "kind": "mall",
+  "lat": 24.037483,
+  "lon": 84.075177,
+  "x": 1212.6,
+  "z": 241.3,
+  "addr": "NH 39, just west of Redma Chowk",
+  "floors": 4,
+  "wall": "#c9c7c2",
+  "trim": "#c4245a",
+  "sign": {
+   "text": "V MART",
+   "bg": "#d3202c",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. South side, faces north. Pale grey block; the lower half carries a large red square V MART between two photo posters, top two floors are open unfinished concrete with a small red V MART on the roof and a red-white finance board. Steps and motorbikes in front. Next door on the right: purple-grey tower with an orange L&T Finance band.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "River View Resort",
+  "hi": "रिवर व्यू रिसॉर्ट",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.030273,
+  "lon": 84.059642,
+  "x": -368.1,
+  "z": 1040.5,
+  "addr": "Main Road, Dewkinagar, Shahpur, by the bridge",
+  "floors": 2,
+  "wall": "#d9cb7a",
+  "trim": "#b5673f",
+  "sign": {
+   "text": "RIVER VIEW RESORT",
+   "bg": "#b5673f",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. West bank of the river. Pale yellow ground floor with dark-edged arched windows; upper front is orange-brown panels with a slanting sheet of deep blue glass and round portholes, white raised letters along the top. Two long wings with blue-grey balconies face a brick-paved yard; entrance is a wide gate on the west with black gates and cream walls.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "H.M. Resort & Hotel",
+  "hi": "एच एम रिसॉर्ट",
+  "aka": "HM Resort",
+  "kind": "hotel",
+  "lat": 24.03948,
+  "lon": 84.08695,
+  "x": 2410.5,
+  "z": 20.0,
+  "addr": "Medininagar-Balumath Road (SH 10), Janakpuri",
+  "floors": 4,
+  "wall": "#8a4a33",
+  "trim": "#2456b8",
+  "sign": {
+   "text": "H.M. RESORT",
+   "bg": "#e9e4da",
+   "fg": "#c0392b"
+  },
+  "look": "Street View Jun 2026. South side, faces north, set back about 30 m behind a paved drive. Narrow brown wood-panel block with blue glass, white lattice strip on the left, white board with red H.M. RESORT, white band and glass doors at the ground, small stair tower on top. Dark grey gate posts, grey iron gates, green generator outside.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Satkar Bhawan",
+  "hi": "सत्कार भवन",
+  "aka": "",
+  "kind": "banquet",
+  "lat": 24.042959,
+  "lon": 84.077027,
+  "x": 1400.8,
+  "z": -365.7,
+  "addr": "Rajhara-Daltonganj Road, Janakpuri, opposite K.P.J. Complex",
+  "floors": 2,
+  "wall": "#2f66c4",
+  "trim": "#b23a36",
+  "sign": {
+   "text": "Satkar Bhawan",
+   "bg": "#b3262a",
+   "fg": "#e9e2d8"
+  },
+  "look": "Street View Jun 2026. East side, faces west. Bright blue two-storey house, cream arched windows, red roof edges, black balcony rails, red framed name board on the roof. Blue wall with white posts and a row of clipped conifers, small black SATKAR BHAWAN plate, brown arched gate on the left.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Celebration Banquet Hall",
+  "hi": "सेलिब्रेशन बैंक्वेट हॉल",
+  "aka": "",
+  "kind": "banquet",
+  "lat": 24.045884,
+  "lon": 84.063938,
+  "x": 69.0,
+  "z": -689.9,
+  "addr": "Police Line Road, opposite Middle School, Hamidganj",
+  "floors": 1,
+  "wall": "#e4e3e0",
+  "trim": "#c22b2f",
+  "sign": {
+   "text": "Celebration Banquet Hall",
+   "bg": "#e9e8e6",
+   "fg": "#c22b2f"
+  },
+  "look": "Street View Jun 2026. Gateway faces south-east. Square red frame; white name board with flowing red Celebration and black Banquet Hall; left bay is a big photo poster, right bay has black double gates with gold flowers and spikes. Hall behind is under a draped cloth roof. Kitchen World shop (black) on the left.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Hotel Galaxy Inn",
+  "hi": "होटल गैलेक्सी इन",
+  "aka": "Marco's Pizza",
+  "kind": "hotel",
+  "lat": 24.037548,
+  "lon": 84.070545,
+  "x": 741.2,
+  "z": 234.1,
+  "addr": "NH 39 / Station Road, opposite the overbridge",
+  "floors": 5,
+  "wall": "#c9ced2",
+  "trim": "#27408c",
+  "sign": {
+   "text": "HOTEL GALAXY INN",
+   "bg": "#2a62b8",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. South side, faces north. Pale grey panel tower with dark blue bands and blue-tinted windows; orange canopy bulging over the drive with a blue name board and flags; orange fins and white name letters on the top blue band. Marco's Pizza kiosk on the left, red and cream striped drive, dark mosaic-tiled gate posts, big trees on the right.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Hotel Grand Jayshree",
+  "hi": "होटल ग्रैंड जयश्री",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.037812,
+  "lon": 84.07376,
+  "x": 1068.4,
+  "z": 204.9,
+  "addr": "service road by Redma overbridge, Abadganj",
+  "floors": 2,
+  "wall": "#e8dfcc",
+  "trim": "#3f5aa8",
+  "sign": {
+   "text": "HOTEL GRAND JAYSHREE",
+   "bg": "#8d8f94",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. Long cream building, faces west on to a quiet lane. Shutters below, upstairs a continuous gallery of wide scalloped arches with black iron railings, thin blue line at the roof. Listing photo: grey name panel with raised letters, small red-tiled porch roof over yellow-framed doors. NH 39 overbridge crosses just south.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Bay of Spices",
+  "hi": "बे ऑफ स्पाइसेज",
+  "aka": "",
+  "kind": "restaurant",
+  "lat": 24.037984,
+  "lon": 84.07377,
+  "x": 1069.4,
+  "z": 185.8,
+  "addr": "ground floor, north end of the Grand Jayshree building, Abadganj",
+  "floors": 2,
+  "wall": "#e8dfcc",
+  "trim": "#7a3420",
+  "sign": {
+   "text": "BAY OF SPICES",
+   "bg": "#7a3420",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. Faces west. Dark red-brown wood frame round white panels, wood board with white BAY OF SPICES and yellow 'Multi Cuisine Restaurant', dark glass double doors, black stone floor, red mat. Arched gallery of the hotel above.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Pink Palace Market",
+  "hi": "पिंक पैलेस",
+  "aka": "Hotel Pink Palace; Anuvij Mansion",
+  "kind": "mall",
+  "lat": 24.041174,
+  "lon": 84.060849,
+  "x": -245.3,
+  "z": -167.8,
+  "addr": "Anuvij Mansion, Vishnu Mandir Road",
+  "floors": 4,
+  "wall": "#a05a4c",
+  "trim": "#e0b52c",
+  "sign": {
+   "text": "ANUVIJ MANSION PINK PALACE / SMART LOOK",
+   "bg": "#e4e0da",
+   "fg": "#b32a4a"
+  },
+  "look": "Street View Jun 2026. East side, faces west. Dull pink-brown building; lower two floors in yellow frames with clothing posters, grey-white strip reading Anuvij Mansion Pink Palace and SMART LOOK in pink-red letters, a passage into the market with grey stone steps and grey shutters.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "The Urban Restaurant",
+  "hi": "द अर्बन रेस्टोरेंट",
+  "aka": "",
+  "kind": "restaurant",
+  "lat": 24.05227,
+  "lon": 84.0662,
+  "x": 299.1,
+  "z": -1397.8,
+  "addr": "Police Line Road, Sudna",
+  "floors": 3,
+  "wall": "#25272b",
+  "trim": "#c8202f",
+  "sign": {
+   "text": "THE Urban RESTAURANT",
+   "bg": "#25272b",
+   "fg": "#e6e2da"
+  },
+  "look": "Street View Jun 2026. West side, faces east. End unit of a two-storey shop row: tall narrow black front with an orange emblem and white letters, strip of food photos, red Coca-Cola board on top, bare roof shed above, black gate signboard on the pavement. Same row to the left: Solar Bazaar (red), CEAT SecuraDrive (blue), Pathak Dental Care (navy).",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Shree Hanuman Misthan Bhandar",
+  "hi": "श्री हनुमान मिष्ठान भंडार",
+  "aka": "",
+  "kind": "sweets",
+  "lat": 24.04921,
+  "lon": 84.065427,
+  "x": 220.5,
+  "z": -1058.6,
+  "addr": "Police Line Road, Hamidganj",
+  "floors": 4,
+  "wall": "#8f7762",
+  "trim": "#4b4f58",
+  "sign": {
+   "text": "श्री हनुमान मिष्ठान भण्डार SWEETS & SNACKS",
+   "bg": "#c8202f",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. West side, faces east. At the pin: 4-storey house clad in brown stone-pattern tiles with one dark grey upright strip and small glass balconies; two-storey house in the same tiles on the left with striped awning, roof garden, red generator. Broad red and grey block paving. Red sweet-shop board is from the listing photo; it was not visible in June 2026 with shutters down, so the exact unit is uncertain.",
+  "seen": true,
+  "conf": "fair",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "The Baithak Restaurant",
+  "hi": "द बैठक रेस्टोरेंट",
+  "aka": "Baithak Dhaba",
+  "kind": "dhaba",
+  "lat": 24.027107,
+  "lon": 84.091137,
+  "x": 2836.5,
+  "z": 1391.5,
+  "addr": "Bypass / Ranchi Road, South Redma",
+  "floors": 1,
+  "wall": "#a5562c",
+  "trim": "#2a2a2c",
+  "sign": {
+   "text": "BAITHAK",
+   "bg": "#2a2a2c",
+   "fg": "#e9e2d6"
+  },
+  "look": "Street View Jun 2026. South-west side of the highway, faces north-east. Low single-storey front in brown wood-look panels with two black-framed glass doors, dark oval board. Paved forecourt; Farmer Associates shop next door; big roadside trees.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Milan Marriage Hall",
+  "hi": "मिलन मैरेज हॉल",
+  "aka": "POP Milan Marriage Hall",
+  "kind": "banquet",
+  "lat": 24.030563,
+  "lon": 84.068313,
+  "x": 514.1,
+  "z": 1008.4,
+  "addr": "Kunjara Patti Road, Nawatoli",
+  "floors": 3,
+  "wall": "#35b3b5",
+  "trim": "#c21f2c",
+  "sign": {
+   "text": "मिलन मैरेज हॉल",
+   "bg": "#c21f2c",
+   "fg": "#ffffff"
+  },
+  "look": "Listing photo, and seen from a distance in Street View (Jun 2026). Turquoise building with grey-white slabs; red single-storey gateway with white Hindi letters, black and gold gates; a second red board on the balcony.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Hotel Koyal",
+  "hi": "होटल कोयल",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.038722,
+  "lon": 84.061992,
+  "x": -129.0,
+  "z": 104.0,
+  "addr": "Zila School Road, by Mahendra Arcade",
+  "floors": 2,
+  "wall": "#b9b3a6",
+  "trim": "#8a4a3a",
+  "sign": {
+   "text": "HOTEL KOYAL",
+   "bg": "#f0efe9",
+   "fg": "#b3262a"
+  },
+  "look": "Street View Jun 2026. South-west side, faces the Zila School wall. Long weathered grey-white row with tall narrow arched openings upstairs, projecting shop boards (Bihar Automobiles, Ahuja), shops up a few steps. Entrance has wooden doors between two white upright boards, red and green letters, Hindi on the left and English on the right.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Bijay Dhaba",
+  "hi": "बिजय ढाबा",
+  "aka": "",
+  "kind": "dhaba",
+  "lat": 24.03742,
+  "lon": 84.06451,
+  "x": 127.2,
+  "z": 248.3,
+  "addr": "Head Post Office Road, near NH 39",
+  "floors": 4,
+  "wall": "#a9a396",
+  "trim": "#c8202f",
+  "sign": {
+   "text": "बिजय ढाबा",
+   "bg": "#c8202f",
+   "fg": "#f4d23a"
+  },
+  "look": "Street View Jun 2026. East side, faces south-west. Ground floor of a bare grey concrete block with big dark mesh-covered openings. Wide red-blue banner, yellow letters, food photos, 'veg and non-veg' line below. Open kitchen on the pavement: steel counter, black pans, clay oven. Popular Medico next door, then Watertec and Amul boards.",
+  "seen": true,
+  "conf": "good",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Prabhat Bakery & Ice-Cream",
+  "hi": "प्रभात बेकरी एंड आइसक्रीम",
+  "aka": "",
+  "kind": "sweets",
+  "lat": 24.043,
+  "lon": 84.07671,
+  "x": 1368.5,
+  "z": -370.2,
+  "addr": "Rajhara-Daltonganj Road, Abadganj, next to Titan Nissan",
+  "floors": 3,
+  "wall": "#d9b48c",
+  "trim": "#1f3f9a",
+  "sign": {
+   "text": "प्रभात बेकरी एंड आइसक्रीम",
+   "bg": "#1f3f9a",
+   "fg": "#ffffff"
+  },
+  "look": "Street View Jun 2026. West side, faces east. Narrow shop, blue board with white Hindi letters and Amul, second navy strip with yellow English letters, red and white chequered step. White Titan Nissan showroom left, Shankar Pharma (white and red board) right.",
+  "seen": true,
+  "conf": "good",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Hotel Crystal Palace",
+  "hi": "होटल क्रिस्टल पैलेस",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.026151,
+  "lon": 84.052272,
+  "x": -1118.0,
+  "z": 1497.5,
+  "addr": "Birsa Nagar Road, 50 m in from the Shahpur petrol pump",
+  "floors": null,
+  "wall": "#2e2f33",
+  "trim": "#e6e3dc",
+  "sign": {
+   "text": "होटल क्रिस्टल पैलेस",
+   "bg": "#2e2320",
+   "fg": "#e8c77a"
+  },
+  "look": "Listing photo only. Charcoal panel side with wall lamps, white frame round a large window, dark band with gold Hindi letters. In June 2026 Street View the pin showed a white block with a hospital board, wide steps and basement shops; the hotel may be a later refit of that building.",
+  "seen": true,
+  "conf": "fair",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Shree Radhe Radhe Sweets",
+  "hi": "श्री राधे राधे स्वीट्स",
+  "aka": "",
+  "kind": "sweets",
+  "lat": 24.037869,
+  "lon": 84.064402,
+  "x": 116.2,
+  "z": 198.5,
+  "addr": "Tinkonia Complex, NH 39 near Head Post Office Road",
+  "floors": null,
+  "wall": null,
+  "trim": "#c8751e",
+  "sign": null,
+  "look": "Listing photo and panorama of Nov 2022. Glass shop front in brown wood frames, wide orange-brown panel canopy with round lamps, green mat on the steps, orange-striped drums outside; school wall and tree shade across the road.",
+  "seen": true,
+  "conf": "fair",
+  "model": 1,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Hotel Manasarovar",
+  "hi": "होटल मानसरोवर",
+  "aka": "Mansarovar",
+  "kind": "restaurant",
+  "lat": 24.039537,
+  "lon": 84.061507,
+  "x": -178.4,
+  "z": 13.6,
+  "addr": "Engineering Road",
+  "floors": null,
+  "wall": "#cdb7c4",
+  "trim": "#5a2a2c",
+  "sign": {
+   "text": "मानसरोवर",
+   "bg": "#8e1f22",
+   "fg": "#f0c63a"
+  },
+  "look": "Listing photo only. Dark red board with yellow Hindi letters, pinkish tiled walls, arched dark doorway up steps, green 'special dosa' board.",
+  "seen": true,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Hotel Manas",
+  "hi": "होटल मानस",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.040102,
+  "lon": 84.060383,
+  "x": -292.7,
+  "z": -49.0,
+  "addr": "Jain Mandir Road, Panch Muhan Chowk",
+  "floors": 4,
+  "wall": null,
+  "trim": null,
+  "sign": {
+   "text": "होटल मानस",
+   "bg": "#c8202f",
+   "fg": "#ffffff"
+  },
+  "look": "Listing photo at night only. Narrow tall front with a balcony on every floor, black railings, red board on the first-floor rail.",
+  "seen": true,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Hot Lips Restaurant",
+  "hi": "हॉट लिप्स रेस्टोरेंट",
+  "aka": "Hotlips",
+  "kind": "restaurant",
+  "lat": 24.037375,
+  "lon": 84.064485,
+  "x": 124.6,
+  "z": 253.3,
+  "addr": "off NH 39 near Head Post Office Road",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Naivedyam",
+  "hi": "नैवेद्यम",
+  "aka": "",
+  "kind": "restaurant",
+  "lat": 24.040021,
+  "lon": 84.061673,
+  "x": -161.5,
+  "z": -40.0,
+  "addr": "Dharamshala Road, opposite Citi Style",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Dawat Restaurant",
+  "hi": "दावत रेस्टोरेंट",
+  "aka": "",
+  "kind": "restaurant",
+  "lat": 24.039462,
+  "lon": 84.062721,
+  "x": -54.8,
+  "z": 21.9,
+  "addr": "2nd floor, Yuvraj Complex, Zila School Road, Chhahmuhan",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Bismillah Hotel",
+  "hi": "बिस्मिल्लाह होटल",
+  "aka": "",
+  "kind": "restaurant",
+  "lat": 24.04189,
+  "lon": 84.059362,
+  "x": -396.6,
+  "z": -247.2,
+  "addr": "Choti Masjid Road",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Madhulikam Sweets",
+  "hi": "मधुलिकम",
+  "aka": "",
+  "kind": "sweets",
+  "lat": 24.040971,
+  "lon": 84.062053,
+  "x": -122.8,
+  "z": -145.3,
+  "addr": "Thana Road",
+  "floors": null,
+  "wall": null,
+  "trim": "#c8202f",
+  "sign": null,
+  "look": "Listing photo at night: red and yellow shop front with a red-framed shutter; Panasonic shop next door.",
+  "seen": true,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Shivam Sweets (Sidhi Wala Dukan)",
+  "hi": "शिवम स्वीट्स (सीढ़ी वाला दुकान)",
+  "aka": "Sidhi wali dukan (the shop with the steps)",
+  "kind": "sweets",
+  "lat": 24.041519,
+  "lon": 84.061125,
+  "x": -217.2,
+  "z": -206.1,
+  "addr": "MG Road side of the main market",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Hotel Pooja Palace",
+  "hi": "होटल पूजा पैलेस",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.041807,
+  "lon": 84.060385,
+  "x": -292.5,
+  "z": -238.0,
+  "addr": "Main Road, market",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Citykart",
+  "hi": "सिटीकार्ट",
+  "aka": "",
+  "kind": "mall",
+  "lat": 24.035156,
+  "lon": 84.063057,
+  "x": -20.7,
+  "z": 499.3,
+  "addr": "Singhania Heights, Dak Bangla Road, near Giriwar High School",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "Listing photo: dark grey fascia with white letters over a deep porch on columns. Not found from the two lanes nearest the pin.",
+  "seen": true,
+  "conf": "guess",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Garden Hut",
+  "hi": "गार्डन हट",
+  "aka": "Garden Hut Chowpatty",
+  "kind": "restaurant",
+  "lat": 24.054811,
+  "lon": 84.065917,
+  "x": 270.3,
+  "z": -1679.5,
+  "addr": "Azad Nagar, Sudna",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "Listing photo: garden seating with a red GARDEN HUT CHOWPATTY board. Street front not found.",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Bandhan Marriage Hall & Restaurant",
+  "hi": "बंधन मैरिज हॉल एंड रेस्टोरेंट",
+  "aka": "Hotel Bandhan",
+  "kind": "banquet",
+  "lat": 24.02958,
+  "lon": 84.074735,
+  "x": 1167.6,
+  "z": 1117.4,
+  "addr": "opposite old private ITI, Belwatika",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "model": 0,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Shanti Palace",
+  "hi": "शांति पैलेस",
+  "aka": "",
+  "kind": "banquet",
+  "lat": 24.044204,
+  "lon": 84.069458,
+  "x": 630.6,
+  "z": -503.7,
+  "addr": "Jail Hata Road, near the overbridge",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Pizza King",
+  "hi": "पिज़्ज़ा किंग",
+  "aka": "",
+  "kind": "restaurant",
+  "lat": 24.041077,
+  "lon": 84.058627,
+  "x": -471.4,
+  "z": -157.1,
+  "addr": "Arhat Road",
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ },
+ {
+  "name": "Anurag Bakery",
+  "hi": "अनुराग बेकरी",
+  "aka": "",
+  "kind": "sweets",
+  "lat": 24.029943,
+  "lon": 84.056542,
+  "x": -683.6,
+  "z": 1077.1,
+  "addr": "Major Somnath Marg, Shahpur",
+  "floors": 1,
+  "wall": null,
+  "trim": "#c8202f",
+  "sign": {
+   "text": "ANURAG BAKERY",
+   "bg": "#ffffff",
+   "fg": "#c8202f"
+  },
+  "look": "Listing photo: single-storey roadside shop, red and white chequered pillars, white board with red letters, glass front.",
+  "seen": true,
+  "conf": "good",
+  "model": 0,
+  "src": [
+   "google maps viewed",
+   "overture"
+  ]
+ },
+ {
+  "name": "Blue Heaven Hotel & Restaurant",
+  "hi": "ब्लू हेवन",
+  "aka": "",
+  "kind": "hotel",
+  "lat": 24.035691,
+  "lon": 84.078367,
+  "x": 1537.1,
+  "z": 440.0,
+  "addr": "Ranchi Road, Redma",
+  "floors": null,
+  "wall": "#e9e6e0",
+  "trim": "#1d1d20",
+  "sign": {
+   "text": "BLUE HEAVEN",
+   "bg": "#1d1d20",
+   "fg": "#ffffff"
+  },
+  "look": "Listing photo at night: white front with a pointed-arch window, black band with BLUE HEAVEN on the left and FASHION WORLD on the right.",
+  "seen": true,
+  "conf": "fair",
+  "model": 0,
+  "src": [
+   "google maps viewed"
+  ]
+ }
+]

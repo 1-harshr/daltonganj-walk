@@ -1,4 +1,6 @@
 import { rgb } from './lib.js';
+import { buildTown } from './town.js';
+import { buildFood } from './food.js';
 // Named chowks, markets, bridges and temples, modelled by hand from the facts in data/street-notes.md. No photos or map imagery are used.
 const W1 = [1, 1, 1], WH = rgb('#ece9df'), CREAM = rgb('#e6d9ae'), BLK = rgb('#1d1e20'), RED = rgb('#b3262a'), YEL = rgb('#e0b021'), SAF = rgb('#f07a1c'), BLU = rgb('#2468b8'), GRN = rgb('#2f6b45'), CON = rgb('#a7a296'), CON2 = rgb('#8d897f'), STEEL = rgb('#8f979c'), IRON = rgb('#5a6064'), WOOD = rgb('#8a6a42'), PINK = rgb('#c98582');
 const FLAGS = [SAF, RED], BIKES = [BLK, RED, rgb('#24488c'), IRON];
@@ -192,5 +194,6 @@ export function buildSpots(R) {
 
   // ---------- Station: the tall national flag ----------
   { const p = spot(1046, 646, .8, 14); if (p) { const [x, z] = p, H = 24; F.lathe(x, 0, z, [[.7, 0], [.7, .7], [.2, .8], [.1, H], [.2, H + .1], [0, H + .4]], STEEL, 10); R.w.boxWall(x, z, 1.2, 1.2, 0); for (const [i, c] of ['#138a36', '#f4f4f0', '#f08a24'].entries()) for (let k = 0; k < 8; k++) { const Y = H - 4.4 + i * 1.4, X = (q) => x + .1 + q * .8, Z = (q) => z + Math.sin(q * .9) * .3 * Math.min(1, q / 2), d = (q) => -q * .04; F.quad([X(k), Y + d(k), Z(k)], [X(k + 1), Y + d(k + 1), Z(k + 1)], [X(k + 1), Y + 1.4 + d(k + 1), Z(k + 1)], [X(k), Y + 1.4 + d(k), Z(k)], [0, 0, 1, 1], rgb(c)); } F.box(x + 3.3, H - 2.5, z + .28, .8, .8, .06, rgb('#1f3f9c')); F.box(x + 3.3, H - 2.35, z + .28, .5, .5, .08, WH); } }
+  { const h = { frame, spot, prop, inside, flag, wall, mural, bikes, lamp }; buildTown(R, h); buildFood(R, h); }
   R.w.road.marks = keep;
 }

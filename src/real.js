@@ -2,6 +2,9 @@ import * as T from 'three';
 import { Geo, rgb } from './lib.js';
 import { HI } from './signs.js';
 import { applySpots, buildSpots, SPOT_LOOK, SPOT_SHOPS } from './spots.js';
+import { applyTown, TOWN_LOOK } from './town.js';
+import { applyFood } from './food.js';
+import { STANDS } from './stands.js';
 // Real spots, modelled by hand from plain facts noted on the street (data/street-notes.md). No photos or map imagery are used.
 const W1 = [1, 1, 1], CON = rgb('#a7a296'), CON2 = rgb('#8d897f'), WH = rgb('#e9e6dc'), BLK = rgb('#1d1e20'), RED = rgb('#b3262a'), GRN = rgb('#2f6b45'), DKG = rgb('#173d2b'), YEL = rgb('#e0b021'), SAF = rgb('#f07a1c'), SHUT = rgb('#5d666b'), MAR = rgb('#7e3336'), STEEL = rgb('#5a6064');
 
@@ -34,14 +37,15 @@ const nearB = (d, x, z, max) => { let m = max, o = null; for (let i = -1; i <= 1
 function front(d, f) { let m = 1e9, o = 0; const n = f.length / 2; for (let e = 0; e < n; e++) { const x0 = f[e * 2] / 10, z0 = f[e * 2 + 1] / 10, x1 = f[(e * 2 + 2) % f.length] / 10, z1 = f[(e * 2 + 3) % f.length] / 10, l = Math.hypot(x1 - x0, z1 - z0); if (l < 4) continue; const x = (x0 + x1) / 2 + (z1 - z0) / l * 2, z = (z0 + z1) / 2 - (x1 - x0) / l * 2; for (const E of d.edges) { const p = E[4]; for (let i = 0; i < p.length - 2; i += 2) { if (Math.abs(p[i] / 10 - x) > 60 && Math.abs(p[i + 2] / 10 - x) > 60) continue; const q = segD(x, z, p[i] / 10, p[i + 1] / 10, p[i + 2] / 10, p[i + 3] / 10); if (q < m) { m = q; o = e; } } } } return o; }
 export function applyReal(d) {
   d.keep = [[1382, 306, 9], [1382, 320, 9], [1382, 246, 7], [1366, 75, 6], [1362, 104, 5], [172, -118, 8], [-316, -515, 7], [-277, -478, 6]]; // no filler buildings in front of these
-  applySpots(d);
+  applySpots(d); applyTown(d);
   const mo = d.landmarks.find(l => l.k === 'theatre'); if (mo) { mo.en = 'Fashion City'; mo.hi = 'फैशन सिटी'; }
   const ka = d.landmarks.find(l => l.k === 'kali'); if (ka) { ka.x = 1358; ka.z = 137; const c = d.chunks[Math.floor(1362 / d.c) + ',' + Math.floor(132 / d.c)]?.b, b = nearB(d, 1361.8, 131.5, 3), i = c ? c.indexOf(b) : -1; if (i >= 0) c.splice(i, 1); } // really stands beside Archana Hotel
   for (const p of PINS) d.places.unshift([...p]);
-  for (const L of [...LOOK, ...SPOT_LOOK]) { const b = nearB(d, ...L.at, 14); if (!b) { console.warn('real: no building at', L.at.join()); continue; } b[0] = L.st; b[1] = L.fl; b.real = { tint: rgb(L.tint), trim: rgb(L.trim) }; if (L.shops && !b[3].length) { const e = front(d, b[2]), f = b[2], l = Math.hypot(f[(e * 2 + 2) % f.length] - f[e * 2], f[(e * 2 + 3) % f.length] - f[e * 2 + 1]) / 10; b[3] = [e, Math.max(2, Math.round(l / 3.4))]; } }
+  for (const L of [...LOOK, ...SPOT_LOOK, ...TOWN_LOOK]) { const b = nearB(d, ...L.at, 14); if (!b) { console.warn('real: no building at', L.at.join()); continue; } b[0] = L.st; b[1] = L.fl; b.real = { tint: rgb(L.tint), trim: rgb(L.trim) }; if (L.shops && !b[3].length) { const e = front(d, b[2]), f = b[2], l = Math.hypot(f[(e * 2 + 2) % f.length] - f[e * 2], f[(e * 2 + 3) % f.length] - f[e * 2 + 1]) / 10; b[3] = [e, Math.max(2, Math.round(l / 3.4))]; } }
   for (const [name, kind, x, z] of [...SHOPS, ...SPOT_SHOPS]) { // take the closest shop front that has no real name yet
     let m = 22, o = null; for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const b of d.chunks[(Math.floor(x / d.c) + i) + ',' + (Math.floor(z / d.c) + j)]?.b || []) { const f = b[2], sh = b[3], nm = b[4] || []; for (let q = 0; q < sh.length; q += 2) { const e = sh[q], x0 = f[e * 2] / 10, z0 = f[e * 2 + 1] / 10, x1 = f[(e * 2 + 2) % f.length] / 10, z1 = f[(e * 2 + 3) % f.length] / 10; for (let k = 0; k < sh[q + 1]; k++) { let used = false; for (let w = 0; w < nm.length; w += 3) if (nm[w] === e && nm[w + 1] === k) used = true; if (used) continue; const t = (k + .5) / sh[q + 1], X = x0 + (x1 - x0) * t, Z = z0 + (z1 - z0) * t, D = Math.hypot(X - x, Z - z); if (D < m) { m = D; o = { b, e, k, X, Z }; } } } }
     if (o) (o.b[4] ??= []).push(o.e, o.k, name); else console.warn('real: no free shop front for', name); d.places.unshift([name, kind, Math.round((o ? o.X : x) * 10) / 10, Math.round((o ? o.Z : z) * 10) / 10]); }
+  applyFood(d); d.stands = STANDS;
 }
 
 /** Hand-made models of real street furniture and corners. */

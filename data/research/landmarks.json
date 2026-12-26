@@ -1,0 +1,1135 @@
+[
+ {
+  "name": "Shahpur Fort",
+  "hi": "शाहपुर किला",
+  "aka": [
+   "Shahpur Kila",
+   "Palamu Palace (likely, see landmarks.md)"
+  ],
+  "kind": "fort",
+  "lat": 24.0298156,
+  "lon": 84.0560868,
+  "x": -729.9,
+  "z": 1091.3,
+  "status": "fix",
+  "existing": "fort",
+  "outside": false,
+  "floors": 3,
+  "wall": "#a5583f",
+  "trim": "#8a8172",
+  "sign": null,
+  "faces": null,
+  "look": "Tall compact ruined palace block on a low earth mound on the north-west side of NH 39, not a low walled enclosure. Road-side faces are bare orange-red brick, almost windowless, about 3 storeys, with two thin projecting dentil bands, small square vents in diamond groups and one dark window hole. Top edge is a row of rounded scalloped battlements in grey weathered plaster; one corner rises a storey higher as a square turret. Other long side: blackened cream lime plaster, ground floor with a row of pointed-arch openings, a gallery with small windows above, uneven broken skyline, tower at the right-hand end. In front of that side a white tiled plinth with small white statues and a yellow flag. Boundary: square grey concrete posts with low brick infill; tarpaulin and tin stalls on the road verge.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Street View (viewed) June 2026 at 24.0296,84.0563 heading 320",
+   "Google Maps visitor photo (viewed) May 2024",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "YSNM College",
+  "hi": "योध सिंह नामधारी महिला महाविद्यालय",
+  "aka": [
+   "YSN Mahila College"
+  ],
+  "kind": "college",
+  "lat": 24.0376,
+  "lon": 84.0685,
+  "x": 533.2,
+  "z": 228.4,
+  "status": "fix",
+  "existing": "college",
+  "outside": false,
+  "floors": 2,
+  "wall": "#eadfb6",
+  "trim": "#d2563a",
+  "sign": null,
+  "faces": null,
+  "look": "POSITION: about 460 m from where the game has it. Two-storey L-shaped building round a lawn: cream walls and parapet, strong orange-red square columns and floor bands, open galleries on both floors, upstairs balustrade of cream pierced blocks, small palms in front. The road-side wall by the pin is cream with purple dancing-women figures and black iron lattice panels, with a red and white zigzag paver footpath.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Dec 2021",
+   "Google Street View (viewed) June 2026 at 24.0374,84.0684",
+   "data/raw/place.geojson (531,222) agrees",
+   "data/raw/osm.json disagrees (91,97)"
+  ]
+ },
+ {
+  "name": "Daltonganj Bus Stand",
+  "hi": "डालटनगंज बस स्टैंड",
+  "aka": [
+   "Old Bus Stand"
+  ],
+  "kind": "station",
+  "lat": 24.0403,
+  "lon": 84.0651,
+  "x": 187.2,
+  "z": -70.9,
+  "status": "fix",
+  "existing": "busstand",
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "src": [
+   "Google Maps listing (viewed), plus code 23R8+42X",
+   "A second entry about 45 m west is marked permanently closed"
+  ]
+ },
+ {
+  "name": "Pahari Mandir",
+  "hi": "पहाड़ी मंदिर",
+  "aka": [
+   "Pahadi Mandir"
+  ],
+  "kind": "temple",
+  "lat": 24.03796,
+  "lon": 84.07955,
+  "x": 1657.5,
+  "z": 188.4,
+  "status": "fix",
+  "existing": "pahari",
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "guess",
+  "src": [
+   "data/raw/place.geojson puts it both here and at (1384,-947)",
+   "Google Street View (viewed) June 2026 at 24.0380,84.0795: only a narrow lane, house gates and a building under green netting, no temple",
+   "Google Maps listing (viewed) shows no Pahari Mandir in Redma"
+  ]
+ },
+ {
+  "name": "Catholic Ashram Church",
+  "hi": "कैथोलिक आश्रम चर्च",
+  "aka": [
+   "Shanti Ki Rani Mahagirjaghar",
+   "Bishop House"
+  ],
+  "kind": "church",
+  "lat": 24.0365197,
+  "lon": 84.0716556,
+  "x": 854.3,
+  "z": 348.1,
+  "status": "fix",
+  "existing": "church",
+  "outside": false,
+  "floors": 1,
+  "wall": "#2f6fd0",
+  "trim": "#7a4a42",
+  "sign": {
+   "text": "CATHOLIC ASHRAM DALTONGANJ",
+   "bg": "#4f8fa8",
+   "fg": "#e8eef0"
+  },
+  "faces": 80,
+  "look": "Modern 1-storey church with no steeple. Wide low front with a flat curved canopy over a verandah, cream wall behind with dark brown doors, broad grey steps. Above it a tall curved wall rises to a sharp prow with a thick overhanging sloping roof edge, a tall framed picture of Mary on the prow and a plain cross on the roof. 2022 colours: pink walls, brown roof edge, sky-blue canopy. By June 2026 the raised part shows bright blue from the road. Gate on Station Road: blue posts, red tiled gate roof, wooden cross, blue double gate with white crosses and red curling bars. Cream compound wall with a row of tall ashoka trees.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Jan 2022",
+   "Google Street View (viewed) June 2026 from Station Road",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Collectorate, Block A",
+  "hi": "समाहरणालय, पलामू",
+  "aka": [
+   "DC Office",
+   "Samaharanalaya"
+  ],
+  "kind": "office",
+  "lat": 24.0391,
+  "lon": 84.0709,
+  "x": 777.4,
+  "z": 62.1,
+  "status": "fix",
+  "existing": "dcoffice",
+  "outside": false,
+  "floors": 2,
+  "wall": "#2f86d6",
+  "trim": "#dfeaf2",
+  "sign": {
+   "text": "समाहरणालय पलामू / BLOCK-A",
+   "bg": "#2f86d6",
+   "fg": "#ffffff"
+  },
+  "faces": null,
+  "look": "Modern two-storey office block. Bright azure-blue frame and columns with pale blue-white walls. Curved front carried on big square blue columns over a drive-in porch with dark green steps, a wide blue-glass window above the porch, rows of windows with air-conditioners, solar panels on the roof, flagpole on a black stone base in front. An older white block with two arches, blue edging and a tiled roof stands in the same compound.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Feb 2024",
+   "Google Maps listing (viewed) plus code 23QC+M95 for Block A; the main collectorate pin is 23QC+VC5, about 55 m north"
+  ]
+ },
+ {
+  "name": "Palamu Zila School",
+  "hi": "पलामू जिला स्कूल",
+  "aka": [
+   "Palamau Zila School"
+  ],
+  "kind": "school",
+  "lat": 24.03925,
+  "lon": 84.06275,
+  "x": -51.9,
+  "z": 45.4,
+  "status": "fix",
+  "existing": "school",
+  "outside": false,
+  "floors": 1,
+  "wall": "#e6e0d2",
+  "trim": "#b04a3c",
+  "sign": {
+   "text": "PALAMAU ZILA SCHOOL",
+   "bg": "#d9d3c6",
+   "fg": "#7a2f28"
+  },
+  "faces": null,
+  "look": "One-storey colonial front: weathered white plaster with brick-red horizontal stripes on the pilasters. Centre bay steps forward with three tall round arches in dark shadow, flanked by one narrower arched opening each side, red keystones over the arches, flat stepped parapet with a long name panel, red plinth. Oval lawn edged with clipped yellow-green hedge in front. To the right a later two-storey wing with pierced balustrade.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Mar 2020",
+   "Google Maps listing (viewed), plus code 23Q7+P4X"
+  ]
+ },
+ {
+  "name": "Surya Mandir",
+  "hi": "सूर्य मंदिर",
+  "aka": [],
+  "kind": "temple",
+  "lat": 24.0516174,
+  "lon": 84.0597017,
+  "x": -362.1,
+  "z": -1325.5,
+  "status": "fix",
+  "existing": "surya",
+  "outside": false,
+  "floors": 1,
+  "wall": "#f2efe8",
+  "trim": "#a83232",
+  "sign": null,
+  "faces": null,
+  "look": "White temple with red lines. High base with about 8 broad white marble steps between stepped side walls. Open verandah on all sides on slim square cream posts, white baluster rail, thin projecting slab roof with a red edge, two-step white parapet with double red stripes. Behind it a broad bullet-shaped white shikhara with vertical ribs, small red lotus finials down the ribs and a red finial on top. Tall bamboo pole with a red flag at the left.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Apr 2022",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Gayatri Mandir",
+  "hi": "गायत्री मंदिर",
+  "aka": [],
+  "kind": "temple",
+  "lat": 24.0486161,
+  "lon": 84.0714541,
+  "x": 833.7,
+  "z": -992.8,
+  "status": "fix",
+  "existing": "gayatri",
+  "outside": false,
+  "floors": 3,
+  "wall": "#e6cf86",
+  "trim": "#cf8a4a",
+  "sign": null,
+  "faces": 280,
+  "look": "From the road mostly hidden: high white wall with a scalloped top, a free-standing pointed-arch gateway in orange-tan with small pink flower patterns, yellow iron gate. Behind it a yellow three-storey building with balconies. No tall spire is seen from the road.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Street View (viewed) June 2026 at 24.0486,84.0713 heading 100",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Hera Masjid",
+  "hi": "हेरा मस्जिद",
+  "aka": [],
+  "kind": "masjid",
+  "lat": 24.0299412,
+  "lon": 84.0689358,
+  "x": 577.5,
+  "z": 1077.3,
+  "status": "fix",
+  "existing": "hera",
+  "outside": false,
+  "floors": 2,
+  "wall": "#f0eee8",
+  "trim": "#8a5bb0",
+  "sign": null,
+  "faces": null,
+  "look": "Mosque set in the street line of Kunjara Patti Rd. White front covered in pointed cusped arches outlined in purple, lavender, blue and green, slim purple and blue pilasters with green feet. Low band of brown, tan and white brick-pattern tiles. Tall double iron gate with brown sheet panels under a fan-shaped grille and Arabic lettering; four steps with blue risers. Upstairs barred windows. No dome is visible from the gate.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Street View (viewed) June 2026",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Madina Masjid",
+  "hi": "मदीना मस्जिद",
+  "aka": [],
+  "kind": "masjid",
+  "lat": 24.0417849,
+  "lon": 84.0561856,
+  "x": -719.8,
+  "z": -235.5,
+  "status": "fix",
+  "existing": "madina",
+  "outside": false,
+  "floors": null,
+  "wall": "#f4f1ea",
+  "trim": "#d9a928",
+  "sign": null,
+  "faces": null,
+  "look": "Two slim roof minarets of unequal size on square grey blocks: white eight-sided shafts with rows of pointed niches, black and yellow-gold patterns, two ring balconies each, striped white and dark brown onion caps with tall gold finials. The street front was not seen.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed) Dec 2021 (posted by a minaret maker, so taken as this mosque only on the listing's word)",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Gandhi Udyan Park",
+  "hi": "गांधी उद्यान पार्क",
+  "aka": [
+   "Gandhi Maidan (next door)"
+  ],
+  "kind": "park",
+  "lat": 24.0318869,
+  "lon": 84.0723888,
+  "x": 928.9,
+  "z": 861.6,
+  "status": "fix",
+  "existing": "park",
+  "outside": false,
+  "floors": null,
+  "wall": "#cf9a86",
+  "trim": "#1f1f20",
+  "sign": null,
+  "faces": null,
+  "look": "Large open lawns. Long straight path of pink, yellow and cream pavers leads to a round raised platform with pink stone planter walls, clipped round bushes and steel railing; in its centre a black seated cross-legged Gandhi on a pink stone base. Children's play area with a yellow-orange giraffe slide and a small white and blue model aeroplane; green hedge wall with big white I (heart) MEDININAGAR letters. The open Gandhi Maidan lies just to the east.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Oct 2024",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "GLA College",
+  "hi": "गणेश लाल अग्रवाल महाविद्यालय",
+  "aka": [
+   "Ganesh Lal Agrawal College"
+  ],
+  "kind": "college",
+  "lat": 24.0452,
+  "lon": 84.0934,
+  "x": 3066.7,
+  "z": -614.1,
+  "status": "fix",
+  "existing": "gla",
+  "outside": false,
+  "floors": 2,
+  "wall": "#e8c65a",
+  "trim": "#9a4636",
+  "sign": {
+   "text": "GANESH LAL AGRAWAL COLLEGE",
+   "bg": "#1f3f9a",
+   "fg": "#ffffff"
+  },
+  "faces": null,
+  "look": "Entrance gate: two cream square posts, white iron double gate with a big dark brown disc on each leaf, long royal-blue board across the top with white English and Hindi lettering and a round emblem. Cream wall with blue bands. Behind it a two-storey yellow building with brick-red sills and railings and a deep flat roof slab.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Feb 2020",
+   "Google Maps listing (viewed), plus code 23WV+49C"
+  ]
+ },
+ {
+  "name": "Town Police Station",
+  "hi": "शहर थाना",
+  "aka": [
+   "Shahar Thana",
+   "Town Thana"
+  ],
+  "kind": "office",
+  "lat": 24.0413,
+  "lon": 84.0627,
+  "x": -57.0,
+  "z": -181.8,
+  "status": "fix",
+  "existing": "police",
+  "outside": false,
+  "floors": 1,
+  "wall": "#f0ede6",
+  "trim": "#c02f2a",
+  "sign": {
+   "text": "शहर थाना",
+   "bg": "#1d2a55",
+   "fg": "#f08a24"
+  },
+  "faces": 235,
+  "look": "Set back behind a long cream compound wall with red-brown pilasters. Behind it a low one-storey white building with a broad red band along the flat roof. Entrance between tall square red posts under a dark blue board with orange letters. Very large trees with trunks painted red and white, blue and white concrete dividers in the road.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Street View (viewed) June 2026 at 24.0414,84.0623 heading 70 and 24.0411,84.0625 heading 40",
+   "Google Maps listing (viewed), plus code 23R7+G3W"
+  ]
+ },
+ {
+  "name": "Sadar Hospital",
+  "hi": "सदर अस्पताल",
+  "aka": [
+   "Medini Rai Medical College Hospital"
+  ],
+  "kind": "hospital",
+  "lat": 24.0450084,
+  "lon": 84.0602837,
+  "x": -302.8,
+  "z": -592.9,
+  "status": "fix",
+  "existing": "hospital",
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "src": [
+   "Google Maps listing (viewed)",
+   "Listing photos show a pale-blue 5-storey campus captioned as the medical college; it does not look like the old in-town compound, so it is NOT recorded as the look"
+  ]
+ },
+ {
+  "name": "Vivekanand Chowk, Shahpur",
+  "hi": "विवेकानंद चौक",
+  "aka": [],
+  "kind": "statue",
+  "lat": 24.0273971,
+  "lon": 84.0522542,
+  "x": -1119.8,
+  "z": 1359.3,
+  "status": "fix",
+  "existing": "vivek",
+  "outside": false,
+  "floors": null,
+  "wall": "#a8a49b",
+  "trim": "#e8742a",
+  "sign": null,
+  "faces": null,
+  "look": "Round island at the junction: low grey concrete ring with railing, clipped round hedge inside, standing Swami Vivekananda in orange robe and turban on a plinth rising from the hedge, tall pole with a long saffron cloth and several small saffron flags. Street-light pole with cameras beside it. Amul and Coca-Cola kiosks and tin stalls around, hoardings behind.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Street View (viewed) Dec 2025 at 24.0273,84.0523 heading 0",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Gandhi Smriti Town Hall",
+  "hi": "गांधी स्मृति टाउन हॉल",
+  "aka": [
+   "Mahatma Gandhi Town Hall",
+   "Old Town Hall"
+  ],
+  "kind": "other",
+  "lat": 24.0352402,
+  "lon": 84.0617555,
+  "x": -153.1,
+  "z": 489.9,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 1,
+  "wall": "#e9e6e0",
+  "trim": "#a83a34",
+  "sign": {
+   "text": "गांधी स्मृति टाउन हॉल डालटनगंज",
+   "bg": "#e9e6e0",
+   "fg": "#a83a34"
+  },
+  "faces": null,
+  "look": "Old hall: long one-storey weathered white building, parapet stepped up in the middle, with brick-red corrugated sheet on both sides of it. Arched red Hindi letters with two spoked wheels and a flame mark on the gable, wide collapsible iron gate below, small louvred windows. In front, on red pavers, a white-tiled round platform with red-brown steps and steel railing carrying a white Gandhi bust on a black inscribed slab under a small canopy on red posts.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Mar 2020",
+   "Google Maps listing (viewed)",
+   "https://lagatar24.com/palamu-congress-demands-renovation-of-gandhi-smiriti-bhavan-in-daltonganj"
+  ]
+ },
+ {
+  "name": "Pt. Deendayal Upadhyay Smriti Nagar Bhawan",
+  "hi": "पंडित दीनदयाल उपाध्याय स्मृति नगर भवन",
+  "aka": [
+   "New Town Hall"
+  ],
+  "kind": "other",
+  "lat": 24.035,
+  "lon": 84.062,
+  "x": -128.2,
+  "z": 516.6,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 2,
+  "wall": "#e8e9ea",
+  "trim": "#23508f",
+  "sign": null,
+  "faces": null,
+  "look": "New town hall beside the old one, in the same yard. Modern front of white cladding panels with a wall of dark blue glass under a blue sloping canopy edge, flat porch on square columns. Inside: red folding seats, cream panelled walls.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed) under the Gandhi town hall listing; that this is the Deendayal hall is inferred",
+   "position read off the map by eye, within about 40 m",
+   "lagatar24.com (used as the town hall)"
+  ]
+ },
+ {
+  "name": "Union Church",
+  "hi": "यूनियन चर्च",
+  "aka": [],
+  "kind": "church",
+  "lat": 24.0375,
+  "lon": 84.0701,
+  "x": 696.0,
+  "z": 239.4,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 1,
+  "wall": "#eef0f4",
+  "trim": "#4a55a8",
+  "sign": {
+   "text": "UNION CHURCH",
+   "bg": "#eef0f4",
+   "fg": "#3f4fb0"
+  },
+  "faces": null,
+  "look": "White church with violet-blue trim. Wide low gable front with a stone cross on the peak, round blue medallion with a white cross and UNION CHURCH in blue letters on either side. Full-width porch with a flat roof on eight round white columns with blue bases, pointed-arch door and two dark pointed windows behind. At the left rear a small square bell tower with a pointed white pyramid spire and cross. Bare earth yard, low white house at the right.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Mar 2022",
+   "Two Google pins: 24.0374357,84.0703114 and 24.0375195,84.069776"
+  ]
+ },
+ {
+  "name": "CNI Church, Redma",
+  "hi": "सीएनआई चर्च मिशन कंपाउंड",
+  "aka": [],
+  "kind": "church",
+  "lat": 24.0391641,
+  "lon": 84.0780394,
+  "x": 1503.8,
+  "z": 55.0,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 1,
+  "wall": "#a9cbd6",
+  "trim": "#7a4a3c",
+  "sign": null,
+  "faces": null,
+  "look": "Small plain pale-blue one-storey chapel, low triangular gable with a round hole, projecting porch with a flat parapet, white grille gate in the centre, pierced lattice openings on both sides, red-brown plinth, three steps, grass yard.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Namdhari Gurudwara",
+  "hi": "नामधारी गुरुद्वारा",
+  "aka": [],
+  "kind": "gurudwara",
+  "lat": 24.0335916,
+  "lon": 84.0680024,
+  "x": 482.5,
+  "z": 672.7,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": "#dcc795",
+  "trim": "#8a4a34",
+  "sign": {
+   "text": "नामधारी गुरुद्वारा",
+   "bg": "#efe9e2",
+   "fg": "#5b3a8c"
+  },
+  "faces": null,
+  "look": "Street entrance in a shop row on Belwatika Road, no dome in view: weathered cream concrete beam with raised red-brown Hindi letters, white panel below with purple lettering, wide gate of pale pink sheet with brown bars, cream piers, shutters on both sides.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Mar 2022",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Old Gurudwara",
+  "hi": "पुराना गुरुद्वारा",
+  "aka": [
+   "Gurudwara Road"
+  ],
+  "kind": "gurudwara",
+  "lat": 24.0293555,
+  "lon": 84.0724188,
+  "x": 931.9,
+  "z": 1142.3,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "src": [
+   "Google Maps listing (viewed)",
+   "Stands on Gurudwara Road, which supports it"
+  ]
+ },
+ {
+  "name": "Jama Masjid",
+  "hi": "जामा मस्जिद",
+  "aka": [],
+  "kind": "masjid",
+  "lat": 24.0403551,
+  "lon": 84.0628783,
+  "x": -38.8,
+  "z": -77.1,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 2,
+  "wall": "#f1f0ea",
+  "trim": "#3f9a62",
+  "sign": null,
+  "faces": null,
+  "look": "Courtyard side: long white arcade in two levels; upstairs a row of cusped arches outlined in green with small red dots in the corners and white railings, ground-floor bays closed with yellow cloth. Marble-look court floor. Street side by the pin: long white wall with a row of small pointed white battlements and shops with awnings.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Street View (viewed) June 2026 at 24.0405,84.0627: battlemented wall on the south-west side, taken to be the mosque",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Choti Masjid",
+  "hi": "छोटी मस्जिद",
+  "aka": [],
+  "kind": "masjid",
+  "lat": 24.0420402,
+  "lon": 84.0595347,
+  "x": -379.0,
+  "z": -263.8,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "src": [
+   "Google Maps listing (viewed)",
+   "The listing photo is a well-known style white shrine dome that may be another place, so it is not used"
+  ]
+ },
+ {
+  "name": "Noori Masjid",
+  "hi": "नूरी मस्जिद",
+  "aka": [],
+  "kind": "masjid",
+  "lat": 24.0450479,
+  "lon": 84.0550007,
+  "x": -840.4,
+  "z": -597.2,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "src": [
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Millat Masjid",
+  "hi": "मिल्लत मस्जिद",
+  "aka": [],
+  "kind": "masjid",
+  "lat": 24.046708,
+  "lon": 84.0575081,
+  "x": -585.3,
+  "z": -781.3,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "src": [
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Karbala, Pahari Mohalla",
+  "hi": "करबला पहाड़ी मुहल्ला",
+  "aka": [
+   "Hussain Nagar"
+  ],
+  "kind": "other",
+  "lat": 24.0463357,
+  "lon": 84.0547127,
+  "x": -869.7,
+  "z": -740.0,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 1,
+  "wall": "#4fb8a0",
+  "trim": "#a99acb",
+  "sign": null,
+  "faces": null,
+  "look": "Low turquoise-green raised platform with short pillars, a few lavender steps in the middle and yellow posts, sandy yard, tall green flag.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed) (night)",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Dr. B. R. Ambedkar Park",
+  "hi": "बी.आर. अम्बेडकर पार्क",
+  "aka": [
+   "Ambedkar Chowk (not confirmed)"
+  ],
+  "kind": "park",
+  "lat": 24.0421676,
+  "lon": 84.061786,
+  "x": -150.0,
+  "z": -278.0,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": "#d9c08a",
+  "trim": "#7a3b4a",
+  "sign": {
+   "text": "अम्बेडकर पार्क",
+   "bg": "#4a4038",
+   "fg": "#f0e4c0"
+  },
+  "faces": null,
+  "look": "Tree park on the south-west bank of the big town pond. Gate of black iron between cream posts with a dark board overhead. Wide yard of interlocking maroon and yellow pavers, big old trees with white-painted trunks. A standing Ambedkar statue, copper-brown, on a tall pale plinth with round white steps. Round shelter with a red-tiled look roof and white lattice rail, benches facing the water, swings, slide and roundabout. From the road: long yellow railing, eucalyptus trees, hoardings.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) 2023",
+   "Google Street View (viewed) June 2026 at 24.0419,84.0616 heading 60",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Police Line Stadium",
+  "hi": "पुलिस लाइन स्टेडियम",
+  "aka": [
+   "Police Line Ground"
+  ],
+  "kind": "stadium",
+  "lat": 24.0486,
+  "lon": 84.0647,
+  "x": 146.5,
+  "z": -991.0,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": "#cfcabd",
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "Rectangular grass and earth field, roughly 115 by 150 m with its edges, ringed by weathered whitish concrete stepped stands, white two-storey buildings behind the north side. Lies on the west side of the main road.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed) pin at the north end 24.049741,84.0650429; centre and size judged by eye from the map"
+  ]
+ },
+ {
+  "name": "Commissioner and DIG Office",
+  "hi": "प्रमंडलीय कार्यालय",
+  "aka": [
+   "Pramandaliya Karyalaya"
+  ],
+  "kind": "office",
+  "lat": 24.046664,
+  "lon": 84.0674474,
+  "x": 426.1,
+  "z": -776.4,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 2,
+  "wall": "#eef0f0",
+  "trim": "#5f93c4",
+  "sign": null,
+  "faces": null,
+  "look": "Long two-storey white building with regular windows and light blue touches at the centre, seen behind trees, with a round garden bed in front.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Circuit House",
+  "hi": "सर्किट हाउस",
+  "aka": [],
+  "kind": "office",
+  "lat": 24.0478399,
+  "lon": 84.0662242,
+  "x": 301.6,
+  "z": -906.7,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "good",
+  "src": [
+   "Google Maps listing (viewed)",
+   "data/raw/place.geojson (301,-907) agrees"
+  ]
+ },
+ {
+  "name": "Ganesh Lal Agrawal High School",
+  "hi": "गणेश लाल अग्रवाल उच्च विद्यालय",
+  "aka": [
+   "GL School"
+  ],
+  "kind": "school",
+  "lat": 24.0397273,
+  "lon": 84.059931,
+  "x": -338.7,
+  "z": -7.5,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": "#d59a92",
+  "trim": "#8f3a34",
+  "sign": {
+   "text": "गणेश लाल अग्रवाल उच्च विद्यालय डालटनगंज",
+   "bg": "#e6dcae",
+   "fg": "#2f7a4a"
+  },
+  "faces": null,
+  "look": "Only the board corner seen: dusty pink wall with a red-brown band, large cream board with green Hindi letters and a red frame.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Giriwar +2 High School",
+  "hi": "गिरिवर +2 उच्च विद्यालय",
+  "aka": [],
+  "kind": "school",
+  "lat": 24.0346045,
+  "lon": 84.0622418,
+  "x": -103.6,
+  "z": 560.4,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 3,
+  "wall": "#efcfa8",
+  "trim": "#8a4a44",
+  "sign": {
+   "text": "गिरिवर +2 उच्च विद्यालय",
+   "bg": "#4a2a3a",
+   "fg": "#ffffff"
+  },
+  "faces": null,
+  "look": "Three-storey pale peach building with maroon floor bands and rows of plain windows, set back from the road. White gate posts with an iron gate and a dark maroon arched board with white letters; low yellow-cream boundary wall.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Street View (viewed) June 2023 at 24.0353,84.0617 heading 90",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Mission Girls' High School",
+  "hi": "मिशन गर्ल्स हाई स्कूल",
+  "aka": [],
+  "kind": "school",
+  "lat": 24.0397439,
+  "lon": 84.0742404,
+  "x": 1117.3,
+  "z": -9.3,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": 3,
+  "wall": "#e9cf6a",
+  "trim": "#2f6fb8",
+  "sign": null,
+  "faces": null,
+  "look": "Wide concrete drive between a bright blue wall and a cream building with a small blue Mary grotto on its wall; at the far end a long yellow school block, about three storeys. From above, a U-shaped block with a blue roof just to the east.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed)",
+   "data/raw/osm.json (1045,-33)"
+  ]
+ },
+ {
+  "name": "Shivaji Maidan",
+  "hi": "शिवाजी मैदान",
+  "aka": [
+   "Shivaji Ground",
+   "Town Hall Playground"
+  ],
+  "kind": "park",
+  "lat": 24.0357,
+  "lon": 84.0621,
+  "x": -118.0,
+  "z": 439.0,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "src": [
+   "Google Maps listing (viewed) (position by eye)",
+   "data/raw/place.geojson (12,117) disagrees"
+  ]
+ },
+ {
+  "name": "Palamu Club",
+  "hi": "पलामू क्लब",
+  "aka": [],
+  "kind": "other",
+  "lat": 24.0353529,
+  "lon": 84.0643643,
+  "x": 112.4,
+  "z": 477.4,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "Large paved yard with a round planted island and low white garden walls under big trees; the building itself was not seen.",
+  "seen": true,
+  "conf": "fair",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed)",
+   "data/raw/place.geojson"
+  ]
+ },
+ {
+  "name": "Birsa Munda Statue, Station Chowk",
+  "hi": "बिरसा मुंडा प्रतिमा",
+  "aka": [
+   "Birsa Chowk"
+  ],
+  "kind": "statue",
+  "lat": 24.0336,
+  "lon": 84.0731,
+  "x": 1001.2,
+  "z": 671.8,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "guess",
+  "src": [
+   "https://thejharkhandstory.co.in/jharkhand-news-150th-birth-anniversary-of-bhagwan-birsa-munda-celebrated-in-daltonganj : full-length statue with steps up to it at the railway station chowk",
+   "Exact spot not found in Street View; coordinates are only the station approach"
+  ]
+ },
+ {
+  "name": "Subhash Chowk",
+  "hi": "सुभाष चौक",
+  "aka": [],
+  "kind": "chowk",
+  "lat": 24.0536618,
+  "lon": 84.0613586,
+  "x": -193.5,
+  "z": -1552.1,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "src": [
+   "Google Maps listing (viewed) (one review; the photo shows only a plain wall, no statue)"
+  ]
+ },
+ {
+  "name": "Birsa Chowk, Shahpur",
+  "hi": "बिरसा चौक",
+  "aka": [],
+  "kind": "statue",
+  "lat": 24.0217315,
+  "lon": 84.0551194,
+  "x": -828.3,
+  "z": 1987.4,
+  "status": "new",
+  "existing": null,
+  "outside": false,
+  "floors": null,
+  "wall": "#e6e4de",
+  "trim": "#3f8fe0",
+  "sign": null,
+  "faces": null,
+  "look": "Standing Birsa Munda drawing a tall white bow: dark brown body, white turban and white dhoti, on a round white marble-look drum, inside a ring of sky-blue iron fence with brown heart-shaped scrolls; white lamp posts with globe lights.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed) Oct 2021",
+   "Google Maps listing (viewed)"
+  ]
+ },
+ {
+  "name": "Palamu New Fort",
+  "hi": "पलामू नया किला",
+  "aka": [
+   "Naya Qila",
+   "Palamu Fort"
+  ],
+  "kind": "fort",
+  "lat": 23.8949232,
+  "lon": 84.2296908,
+  "x": 16934.3,
+  "z": 16044.1,
+  "status": "new",
+  "existing": null,
+  "outside": true,
+  "floors": null,
+  "wall": "#b89a7c",
+  "trim": "#5fa3b8",
+  "sign": null,
+  "faces": null,
+  "look": "Nagpuri Gate: tall flat-topped gatehouse in weathered buff and pinkish stone and plaster, one deep pointed arch, three-sided column of small niches on each side of it, small turquoise and blue tile pieces along the arch frame, a line of small openings above and rounded battlements on top; creepers and forest pressing in on both sides.",
+  "seen": true,
+  "conf": "good",
+  "src": [
+   "Google Maps visitor photo (viewed)",
+   "Google Maps listing (viewed)",
+   "https://en.wikipedia.org/wiki/Palamu_fort",
+   "https://latehar.nic.in/tourist-place/palamu-fort/",
+   "https://www.livehistoryindia.com/story/photo-essays/the-twin-forts-of-palamau/"
+  ]
+ },
+ {
+  "name": "Palamu Old Fort",
+  "hi": "पलामू पुराना किला",
+  "aka": [
+   "Purana Qila"
+  ],
+  "kind": "fort",
+  "lat": 23.8955,
+  "lon": 84.2361,
+  "x": 17586.5,
+  "z": 15980.1,
+  "status": "new",
+  "existing": null,
+  "outside": true,
+  "floors": null,
+  "wall": null,
+  "trim": null,
+  "sign": null,
+  "faces": null,
+  "look": "",
+  "seen": false,
+  "conf": "fair",
+  "src": [
+   "Google Maps listing (viewed), plus code V6WP+6C",
+   "https://www.livehistoryindia.com/story/photo-essays/the-twin-forts-of-palamau/ : rectangle about 250 by 150 yards, walls about 25 ft, ruined palace, three-domed brick mosque"
+  ]
+ }
+]

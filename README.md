@@ -16,9 +16,17 @@ An unofficial fan project. Shop, hotel and brand names appear only because they 
 
 **Named places (`src/spots.js`):** Sattar Seth, Kanni Ram, Sahitya Samaj, Kachahri, Jailhata, Sadik, Bairiya and Belwatika chowks; Police Line, Machhli Bazar, Sabzi Market, Arhat Road, Marine Drive, both overbridges, Hotel Nirvana, Shani, Beni and Chitragupt temples, the hospital gate and the Golghar. The facts are in `data/street-notes.md`. Map search also knows common spellings (Satarset, Masli, Belvatica, Baria, Sunny Mandir).
 
+**Town landmarks (`src/town.js`):** Town Hall, Nagar Bhawan, Union and CNI churches, Catholic church, Jama, Hera and Madina masjids, Namdhari Gurudwara, Karbala, Ambedkar Park, Police Line Stadium, Birsa Chowk, the Collectorate, Commissioner's office, town police station, bus stand, YSNM and GLA colleges and four schools.
+
+**Food, hotels and big shops (`src/food.js`):** 26 fronts, among them Lazeez, Jinwaram, Sukrit, Jyotilok, RDS, Shivaay Blue, Galaxy Inn, River View, H.M. Resort, Domino's, Citi Style, V-Mart and Vishal Mega Mart. Another 15 places are pins only.
+
+**Areas (`src/areas.js`):** 31 neighbourhoods drawn as a map layer. No official ward map was found, so the borders are approximate: they follow roads, rail and water around the known name points. Facts, sources and doubts for all of this are in `data/research/`.
+
+**Not confirmed in the new places:** Citi Style and Style Baazar (seen in 2021 imagery), Reliance SMART, Crystal Palace and the exact Hanuman Misthan shutter; which way YSNM College faces; and any pin listed as position only.
+
 **Not confirmed there:** the fish trays at Machhli Bazar, the exact form of the Sankat Mochan shrine and the Police Line gate, and the positions of small stalls.
 
-**Invented or approximate:** all other building heights, colours and styles, the filler buildings, yards and lane walls, and most small stalls and advert boards. The fort and school follow the general look of the real ones; other landmarks are invented. Also approximate: flat terrain; the bus stand and park positions; the 12 shops you can enter and the generic signboards. Some open-data pins may be misplaced.
+**Invented or approximate:** all other building heights, colours and styles, the filler buildings, yards and lane walls, and most small stalls and advert boards. The fort and school follow the general look of the real ones; landmarks not named above are invented. Also approximate: flat terrain; the park position; the 12 shops you can enter and the generic signboards. Some open-data pins may be misplaced.
 
 `tools/build_world.py` turns `data/raw/` into `public/world.json` (needs Python with shapely and numpy; the raw map downloads are not in this repository).
 Handy URLs: `?x=&z=&yaw=` start point, `?t=19.5` time, `?w=rain|fog`, `?at=station`, `?q=low|medium|high`.
