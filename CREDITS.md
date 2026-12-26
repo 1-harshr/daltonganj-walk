@@ -6,6 +6,8 @@
 - **Trees, cows, bull, dogs:** [Quaternius](https://quaternius.com) (CC0).
 - **Goat:** Poly by Google, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - **Engine:** [three.js](https://threejs.org) (MIT). **Physics:** [Rapier](https://rapier.rs) (Apache 2.0).
+- **Title lettering:** [Modak](https://github.com/EkType/Modak) by Ek Type (SIL Open Font License 1.1, text in `public/loader/MODAK-OFL.txt`).
+- The loading-screen town is original art, drawn by `tools/make_loader.py`.
 - E-rickshaw, hand carts, landmarks, leaves, signboards and all sound were made for this project.
 
 This is an unofficial fan project. Shop, hotel and brand names appear only because they stand on the real streets; none of them made or endorsed this game. Building looks, many shop names and all characters and stories are invented.
