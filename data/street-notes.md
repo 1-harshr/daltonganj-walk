@@ -103,3 +103,47 @@ Kali Mandir Road corner (24.0387,84.0769, looking south-west): Archana Hotel and
 South arm (24.0370,84.0768, looking south-east): long three-storey bright red shop building (1-India store, Mentors Eduserv above) with a glass band of clothes; beside it a dark grey three-storey block with wooden slats on top: Trends. Red generator boxes on the verge. Further south on the left a small yellow stepped temple tower over orange walls.
 Road to the north-east, SH 10 (24.0381,84.0783, looking south): huge neem tree on the verge with tyres hung on it (tyre repair), white two-storey house with long balcony, Magahi Paan shop (red board, brick pillars), Oxygenation Tutorials (brown board, yellow and grey pillars, wide steps).
 By Kundan Medical Hall (24.0386,84.0797, looking south-east): pale green-yellow house with roof rooms and iron gate, Amul milk parlour in front (pink and white with blue letters), old grey two-storey corner building with a huge empty hoarding frame on its roof, building under construction in green netting and bamboo, big overhanging trees.
+
+# Round of 26 Dec 2026: named chowks, markets, bridges (Street View June 2026 unless said; facts only)
+
+Game position = ((lon - 84.06326) * 101750, (24.03966 - lat) * 110850).
+
+**Names.** "Satarset" is Sattar Seth Chowk (सत्तर सेठ चौक). "Sunny Mandir" is Shani Mandir. "Pachwan Chowk" is taken to be Panch Muhan. "Chhawan" is Chhahmuhan. Sahitya Samaj Chowk is the same junction as Bharat Mata Chowk. "Machhli Bazar" is the address of fish shops on Belwatika Road. Sadik Manzil Chowk stands at 24.0359,84.0658; the game had it about 80 m too far south-east.
+
+**Sattar Seth Chowk** (24.04284,84.05968): south-east side cream two-storey house with long curved balconies and brown shutters: Maa Annapurna Samosa Bhandar (green board, red letters), Eye Care Chashma Ghar (pale blue), Reo electric shop (orange). East corner: rounded three-storey white and brown building, Krishna Sweets, blue shutters. North-west: long grey plastered compound wall, litter at its foot, yellow Sagar Print Media board on poles. North: cream and brown house with balconies. Two phone towers to the west.
+
+**Kanni Ram Chowk** (24.04226,84.05865): vegetable sellers sitting on the ground all round. North: one-storey purple-pink house with three round medallions on the parapet, tin awning, Manish Caterers board. Left of it Green Grocery Mart (orange board). South-east: cream three-storey with bands of dark windows, yellow boards; low electric-works shop, transformer on posts. West: old tiled house, red-roofed blue cart.
+
+**Sahitya Samaj Chowk** (24.04464,84.06319): middle: glass-walled case with a pale pyramid roof, inside it a standing Bharat Mata with a lion; dark stone base, round plinth striped grey and brown, steel railing, red flags. North-west: old two-storey block with a red-white ATM. North: white two-storey bank with blue board. South-east: drinking-water shelter with red roof and yellow band, blue board; yellow shop; hoarding on green mesh. South-west: melon carts under a red-yellow umbrella, steel hoarding frames.
+
+**Police Line** (24.0474,84.0646): long painted boundary wall in bright panels, huge shade trees, Chaurasia tea shop with blue counter and blue benches under a checked awning, food carts, wide dirt verge. Stadium further north (24.0495,84.0652).
+
+**Shani Mandir** (24.0435,84.0611): pink house front; one tall narrow stepped brick-pink spire with a dark top; yellow board with red letters and black ends; black band with gold letters over the door; orange-red door posts; red tiled step; flower and puja counters both sides under tin and green tarp.
+
+**Sadar Hospital gate** (24.0438,84.0608): blue beam on square grey concrete posts across the road, white and yellow letters: Medini Rai Medical College Hospital, red cross at both ends; black iron gates; juice stall on the left. Inside, to the right, the Golghar: a low white eight-sided building with red trim and blue railing. Three-wheelers and a tarpaulin stand across the road.
+
+**Machhli Bazar** (24.0331,84.0688): north side of Belwatika Road on the bank of the pond, under very large spreading trees; bamboo rails, blue tarps, tin, pickup vans. Fish trays themselves were not seen at this hour. South side: school wall with a yellow-brown board.
+
+**Sabzi Market Road** (24.0415,84.0607, looking south-west): both sides lined with umbrellas (green-white, red-blue-white), fruit and vegetable carts, boxes; tall white building with arched windows on the left; Gift Point (red, yellow letters) on the right. A 2023 report said the wholesale mandi moved to the bus depot; the street was still a full market in 2026.
+
+**Arhat Road** (24.0414,84.0590): wholesale street, sacks and baskets on both sides, cycle-vans, balconies with railings; Bhaskar Puja Bhandar (orange board); pale blue house with slanting red-brown stone stripes and green shutters. South end (24.0396,84.0598): tall grey stone temple tower with ribs (Beni Mandir) behind Apni Dukan.
+
+**Marine Drive / Koel River Front** (24.0342,84.0623; visitor photo 2020): bank park just upstream of the road bridge. Paving of rough stones painted pink, blue and yellow; river edge with white posts topped by red pyramids and brown rails on a blue kerb; blue planters with trees; painted mural wall; red umbrellas and food stalls; benches.
+
+**Sadik Manzil Chowk** (24.0355,84.0660): big spreading trees, stand for blue and green autos; west side a low row with awnings: Metro Glass, Palamu Biryani Corner (red counter), electrical shop, blue shutters; east side patched tarpaulin fence, tent house with coloured tiles.
+
+**Kachahri Chowk** (24.0385,84.0688): traffic lights, red court corner, blue wall. South service road (24.0380,84.0697): wall painted with village scenes and slogans on clean city and trees, lemon and mango carts under umbrellas, bare steel frames. Flyover ramp wall opposite: black band above, cream band with dark dancing figures, yellow-black rails on top.
+
+**Overbridge, NH 39** (24.0379,84.0729): two yellow-black rails between yellow-black posts, narrow broken footpath, tall lamp posts. Below at the east end painted adverts (Target Spoken Centre, IPTA) on the ramp wall, long white shop building with blue glass opposite.
+
+**Jailhata Overbridge** (24.0450,84.0692 to 24.0470): solid parapets in broad black and white upright stripes; tall grey metal sheets above them over the railway; lamp posts on one side only. **Jailhata Chowk**: Google's pin (24.0480,84.0688) is off any junction, so the foot of the flyover (about 24.0434,84.0686) is used. There: Outfit Adda (black board), SBI board, Career Setu on a white house with rounded corner and purple edging, blue-grey houses.
+
+**Bairiya Chowk** (24.0571,84.0769): wide open junction, no monument; floodlight mast; pink three-storey block; yellow awnings (Madhur Jalpan); blue and white Vindhyachal Hospital; bright orange temple spire to the north; purple buildings to the north-east; south-east a green walled enclosure with a tall wooden and bamboo tower with a silver dome, large hoarding behind.
+
+**Belwatika Chowk** (24.0311,84.0714): Kushwaha Medical Hall (red, white letters and crosses, red posts), Shyam General Store, grey shutters under a tin strip with bare brick three-storey house behind, turquoise wall, orange four-storey house up the road, Lassi shop.
+
+**Hotel Nirvana** (24.0323,84.0697): about five storeys; peach side wall with small blue windows; grey slab and glass tower at the front; dusty pink ground floor with raised letters; curved pale canopy with the name in script and a small red square; wide dark steps; planted terrace. Next door a grey-blue house on round columns.
+
+**Chitragupt Mandir** (24.0325,84.0647, River Side Rd): white wall set with chips of coloured stone; brown granite gateway with half-round top, brown lattice gates; behind it a long orange one-storey hall with yellow eaves and a yellow stepped tower with loudspeakers; red flags.
+
+**Station front**: also a very tall flagpole with the national flag.

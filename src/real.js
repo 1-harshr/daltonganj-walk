@@ -1,6 +1,7 @@
 import * as T from 'three';
 import { Geo, rgb } from './lib.js';
 import { HI } from './signs.js';
+import { applySpots, buildSpots, SPOT_LOOK, SPOT_SHOPS } from './spots.js';
 // Real spots, modelled by hand from plain facts noted on the street (data/street-notes.md). No photos or map imagery are used.
 const W1 = [1, 1, 1], CON = rgb('#a7a296'), CON2 = rgb('#8d897f'), WH = rgb('#e9e6dc'), BLK = rgb('#1d1e20'), RED = rgb('#b3262a'), GRN = rgb('#2f6b45'), DKG = rgb('#173d2b'), YEL = rgb('#e0b021'), SAF = rgb('#f07a1c'), SHUT = rgb('#5d666b'), MAR = rgb('#7e3336'), STEEL = rgb('#5a6064');
 
@@ -33,11 +34,12 @@ const nearB = (d, x, z, max) => { let m = max, o = null; for (let i = -1; i <= 1
 function front(d, f) { let m = 1e9, o = 0; const n = f.length / 2; for (let e = 0; e < n; e++) { const x0 = f[e * 2] / 10, z0 = f[e * 2 + 1] / 10, x1 = f[(e * 2 + 2) % f.length] / 10, z1 = f[(e * 2 + 3) % f.length] / 10, l = Math.hypot(x1 - x0, z1 - z0); if (l < 4) continue; const x = (x0 + x1) / 2 + (z1 - z0) / l * 2, z = (z0 + z1) / 2 - (x1 - x0) / l * 2; for (const E of d.edges) { const p = E[4]; for (let i = 0; i < p.length - 2; i += 2) { if (Math.abs(p[i] / 10 - x) > 60 && Math.abs(p[i + 2] / 10 - x) > 60) continue; const q = segD(x, z, p[i] / 10, p[i + 1] / 10, p[i + 2] / 10, p[i + 3] / 10); if (q < m) { m = q; o = e; } } } } return o; }
 export function applyReal(d) {
   d.keep = [[1382, 306, 9], [1382, 320, 9], [1382, 246, 7], [1366, 75, 6], [1362, 104, 5], [172, -118, 8], [-316, -515, 7], [-277, -478, 6]]; // no filler buildings in front of these
+  applySpots(d);
   const mo = d.landmarks.find(l => l.k === 'theatre'); if (mo) { mo.en = 'Fashion City'; mo.hi = 'फैशन सिटी'; }
   const ka = d.landmarks.find(l => l.k === 'kali'); if (ka) { ka.x = 1358; ka.z = 137; const c = d.chunks[Math.floor(1362 / d.c) + ',' + Math.floor(132 / d.c)]?.b, b = nearB(d, 1361.8, 131.5, 3), i = c ? c.indexOf(b) : -1; if (i >= 0) c.splice(i, 1); } // really stands beside Archana Hotel
   for (const p of PINS) d.places.unshift([...p]);
-  for (const L of LOOK) { const b = nearB(d, ...L.at, 14); if (!b) { console.warn('real: no building at', L.at.join()); continue; } b[0] = L.st; b[1] = L.fl; b.real = { tint: rgb(L.tint), trim: rgb(L.trim) }; if (L.shops && !b[3].length) { const e = front(d, b[2]), f = b[2], l = Math.hypot(f[(e * 2 + 2) % f.length] - f[e * 2], f[(e * 2 + 3) % f.length] - f[e * 2 + 1]) / 10; b[3] = [e, Math.max(2, Math.round(l / 3.4))]; } }
-  for (const [name, kind, x, z] of SHOPS) { // take the closest shop front that has no real name yet
+  for (const L of [...LOOK, ...SPOT_LOOK]) { const b = nearB(d, ...L.at, 14); if (!b) { console.warn('real: no building at', L.at.join()); continue; } b[0] = L.st; b[1] = L.fl; b.real = { tint: rgb(L.tint), trim: rgb(L.trim) }; if (L.shops && !b[3].length) { const e = front(d, b[2]), f = b[2], l = Math.hypot(f[(e * 2 + 2) % f.length] - f[e * 2], f[(e * 2 + 3) % f.length] - f[e * 2 + 1]) / 10; b[3] = [e, Math.max(2, Math.round(l / 3.4))]; } }
+  for (const [name, kind, x, z] of [...SHOPS, ...SPOT_SHOPS]) { // take the closest shop front that has no real name yet
     let m = 22, o = null; for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) for (const b of d.chunks[(Math.floor(x / d.c) + i) + ',' + (Math.floor(z / d.c) + j)]?.b || []) { const f = b[2], sh = b[3], nm = b[4] || []; for (let q = 0; q < sh.length; q += 2) { const e = sh[q], x0 = f[e * 2] / 10, z0 = f[e * 2 + 1] / 10, x1 = f[(e * 2 + 2) % f.length] / 10, z1 = f[(e * 2 + 3) % f.length] / 10; for (let k = 0; k < sh[q + 1]; k++) { let used = false; for (let w = 0; w < nm.length; w += 3) if (nm[w] === e && nm[w + 1] === k) used = true; if (used) continue; const t = (k + .5) / sh[q + 1], X = x0 + (x1 - x0) * t, Z = z0 + (z1 - z0) * t, D = Math.hypot(X - x, Z - z); if (D < m) { m = D; o = { b, e, k, X, Z }; } } } }
     if (o) (o.b[4] ??= []).push(o.e, o.k, name); else console.warn('real: no free shop front for', name); d.places.unshift([name, kind, Math.round((o ? o.X : x) * 10) / 10, Math.round((o ? o.Z : z) * 10) / 10]); }
 }
@@ -46,7 +48,7 @@ export function applyReal(d) {
 export class Real {
   constructor(w, scene, life) {
     this.w = w; this.life = life; this.g = {}; this.B = []; this.G = (n) => this.g[n] ??= new Geo();
-    this.clock(19.4, -9.4); this.market(); this.shrine(); this.umbrellas(); this.panch(); this.stationRoad(); this.mgRoad(); this.kutchery(); this.busRoad(); this.nh39(); this.walls(); this.redma(); this.hospitalRoad();
+    this.clock(19.4, -9.4); this.market(); this.shrine(); this.umbrellas(); this.panch(); this.stationRoad(); this.mgRoad(); this.kutchery(); this.busRoad(); this.nh39(); this.walls(); this.redma(); this.hospitalRoad(); buildSpots(this);
     for (const n in this.g) { const m = this.g[n].mesh(w.m[n]); if (m) { m.updateMatrixWorld(true); scene.add(m); } } this.boards(scene);
   }
   /** Is a circle clear of roads and buildings? */
@@ -110,7 +112,11 @@ export class Real {
   }
   /** Pink temple with stepped white spires on MG Road, by Hospital Chowk. */
   mgRoad() {
-    const L = this.w.d.landmarks.find(l => l.k === 'shani'); if (!L) return; const { x, z, a } = L, P = this.G('plain'), F = this.G('flat'), pk = rgb('#d99a9c'), s = Math.sin(a), c = Math.cos(a), at = (u, v) => [x + c * u + s * v, z - s * u + c * v]; P.box(x, 0, z, 7.4, 4.2, 5.4, pk, a); P.box(x, 4.2, z, 7.8, .3, 5.8, WH, a); this.w.boxWall(x, z, 7.4, 5.4, a); for (const [u, h] of [[-2.3, 2.6], [0, 3.6], [2.3, 2.6]]) { const [X, Z] = at(u, 0); for (let k = 0; k < 6; k++) P.box(X, 4.5 + k * h / 6, Z, 1.9 * (1 - k / 6.6), h / 6 + .02, 1.9 * (1 - k / 6.6), k % 2 ? pk : WH, a); F.lathe(X, 4.5 + h, Z, [[.14, 0], [.2, .15], [0, .55]], YEL, 8); } for (const u of [-2.3, 0, 2.3]) { const [X, Z] = at(u, 2.73); F.box(X, .2, Z, 1.2, 2.3, .06, rgb('#4a1c10'), a); } for (let i = 0; i < 12; i++) { const [X, Z] = at(-3.3 + i * .6, 2.85); F.lathe(X, 2.6, Z, [[0, 0], [.1, .1], [.08, .6], [0, .7]], i % 2 ? SAF : YEL, 6); } const [X, Z] = at(0, 2.8); this.B.push({ x: X, z: Z, y: 3.4, W: 4.6, H: .7, a, bg: '#e07a1c', fg: '#ffffff', t: 'श्री शनि मंदिर', s: '' });
+    const L = this.w.d.landmarks.find(l => l.k === 'shani'); if (!L) return; const { x, z, a } = L, P = this.G('plain'), F = this.G('flat'), pk = rgb('#eab8b4'), s = Math.sin(a), c = Math.cos(a), at = (u, v) => [x + c * u + s * v, z - s * u + c * v]; const box = (G, u, y, v, w, h, d, col) => { const q = at(u, v); G.box(q[0], y, q[1], w, h, d, col, a); }, brick = rgb('#d39a8e'), dark = rgb('#6d4a44'), post = rgb('#e2502a'), sg = (u, y, v, W, H, bg, fg, t, s = '') => { const q = at(u, v); this.B.push({ x: q[0], z: q[1], y, W, H, a, bg, fg, t, s }); };
+    box(P, 0, 0, 0, 7.4, 5.6, 5.4, pk); box(P, 0, 5.6, 0, 7.7, .25, 5.7, rgb('#c4807c')); this.w.boxWall(x, z, 7.4, 5.4, a); for (let i = 0; i < 9; i++) box(P, -3.4 + i * .85, 4.1, 2.74, .1, 1.5, .08, rgb('#a8524e')); // pink house front
+    for (let k = 0; k < 13; k++) { const w = 2.6 * (1 - k / 13.6); box(P, -.4, 5.8 + k * .42, .6, w, .36, w, brick); box(P, -.4, 6.16 + k * .42, .6, w * .93, .07, w * .93, dark); } { const [X, Z] = at(-.4, .6); F.lathe(X, 11.2, Z, [[.16, 0], [.24, .2], [.08, .5], [.14, .75], [0, 1.2]], dark, 10); } // one tall narrow spire
+    box(F, 0, 0, 2.73, 2.1, 2.7, .06, rgb('#171314')); for (const u of [-1.2, 1.2]) box(P, u, 0, 2.85, .3, 2.8, .3, post); box(this.G('pave'), 0, .02, 3.6, 3, .12, 1.7, W1); sg(0, 2.85, 2.95, 3.6, .62, '#17181a', '#e8c04a', 'श्री शनि देव मन्दिर'); sg(0, 3.75, 3.05, 5, 1.35, '#f2dc2a', '#c4202a', 'श्री शनिदेव मंदिर', 'हॉस्पिटल चौक');
+    for (const s0 of [-1, 1]) { box(P, s0 * 2.75, 0, 3.35, 2.1, .95, .8, rgb(s0 < 0 ? '#d8d2c2' : '#b9a878')); const q = [[-1.2, 2.5, 4.3], [1.2, 2.5, 4.3], [1.2, 3, 2.7], [-1.2, 3, 2.7]].map(([u, y, v]) => { const p = at(s0 * 2.75 + u, v); return [p[0], y, p[1]]; }); this.G('tin').quad(...q, [0, 0, 1, .5], s0 < 0 ? rgb('#8f9698') : rgb('#2fae5a')); for (let i = 0; i < 6; i++) { const [X, Z] = at(s0 * 2.75 - .9 + i * .36, 3.75); F.lathe(X, 1.5, Z, [[0, 0], [.1, .1], [.08, .75], [0, .85]], i % 2 ? SAF : YEL, 6); F.lathe(X, .95, Z - .1, [[.13, 0], [.12, .1], [0, .2]], [RED, SAF, YEL][i % 3], 7); } } sg(-2.75, .15, 3.77, 2, .7, '#e9e4da', '#2a4a9a', 'पूजा सामग्री');
     for (const [i, u] of [-5, 5].entries()) { const q = at(u, 3.6), o = this.spot(q[0], q[1], 1, 6); if (o) this.prop('p_brolly', o[0], o[1], a, [SAF, RED][i]); }
   }
   /** Walk along the road nearest a point, on the side that (hx,hz) points to: fn(x, z, angle facing the road, step). */

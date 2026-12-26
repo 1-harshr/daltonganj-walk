@@ -362,7 +362,7 @@ idx = {v[0]: v for v in nodes.values()}
 def chowk(k, en, hi, la, lo, r):
     x, z = XZ(la, lo); n = min((n for n in deg if deg[n] >= 3), key=lambda n: math.hypot(idx[n][1]-x, idx[n][2]-z)-6*deg[n]); return dict(k=k, en=en, hi=hi, x=round(idx[n][1], 1), z=round(idx[n][2], 1), r=r)
 chowks = [chowk('chhah', 'Chhahmuhan', 'छहमुहान', 24.0397, 84.0633, 2.2), chowk('panch', 'Panch Muhan', 'पंचमुहान', 24.0405, 84.0610, 0), chowk('redma', 'Redma Chowk', 'रेड़मा चौक', 24.0377, 84.0768, 2.2),
- chowk('sadik', 'Sadik Manzil Chowk', 'सद्दीक मंजिल चौक', 24.0354, 84.0662, 0), chowk('kanni', 'Kanniram Chowk', 'कन्नीराम चौक', 24.0422, 84.0586, 0), chowk('hosp', 'Hospital Chowk', 'अस्पताल चौक', 24.0434, 84.0610, 0), chowk('bairiya', 'Bairiya Chowk', 'बैरिया चौक', 24.0571, 84.0768, 1.8), chowk('vivek', 'Vivekanand Chowk', 'विवेकानंद चौक', 24.0274, 84.0522, 0)]
+ chowk('sadik', 'Sadik Manzil Chowk', 'सद्दीक मंजिल चौक', 24.0358, 84.0658, 0), chowk('kanni', 'Kanniram Chowk', 'कन्नीराम चौक', 24.0422, 84.0586, 0), chowk('hosp', 'Hospital Chowk', 'अस्पताल चौक', 24.0434, 84.0610, 0), chowk('bairiya', 'Bairiya Chowk', 'बैरिया चौक', 24.0571, 84.0768, 0), chowk('vivek', 'Vivekanand Chowk', 'विवेकानंद चौक', 24.0274, 84.0522, 0)]
 print(chowks)
 plat = [p for f in load('infrastructure.geojson') if f['properties']['class'] == 'platform' for p in topoly(f) if AREA.intersects(p)]
 cross = []
