@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { SHEET } from './lean.js';
 import { rng, pick } from './lib.js';
 export const HI = "'Noto Sans Devanagari','Kohinoor Devanagari','Mukta','Mangal',sans-serif";
 /** Shop interior kinds; index = cell in the shopfront atlas. */
@@ -32,12 +33,12 @@ function drawSign(g, x, y, w, h, a, b, r) {
   if (b) { fit(a, h * .4, y + h * .45, '800'); fit(b, h * .18, y + h * .83, '600'); } else fit(a, h * .42, y + h * .54, '800');
   g.globalAlpha = .1; g.fillStyle = '#5a4630'; for (let i = 0; i < 7; i++) g.fillRect(x + r() * w, y + r() * h * .4, 2 + r() * 4, h * (.3 + r() * .5)); g.globalAlpha = 1;
 }
-const canvas = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d')]; };
+const canvas = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return [c, c.getContext('2d', { willReadFrequently: true })]; };
 const tex = (c, rep) => { const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; if (rep) t.wrapS = t.wrapT = T.RepeatWrapping; return t; };
 /** Two atlases: named places from open data, and invented signs. cell(id) -> {t: 0|1, uv, kind} */
 export function signAtlas(names, enter) {
-  const r = rng(7), A = canvas(4096, 4096), B = canvas(2048, 2048), cells = {}, gen = [];
-  const all = [...enter.map(e => ['*' + e[0], e[1], e[2]]), ...names.map(n => [n, n, ''])];
+  const r = rng(7), K = SHEET.k, A = canvas(4096 * K, 4096 * K), B = canvas(2048 * K, 2048 * K), cells = {}, gen = [];
+  A[1].scale(K, K); B[1].scale(K, K); const all = [...enter.map(e => ['*' + e[0], e[1], e[2]]), ...names.map(n => [n, n, ''])];
   all.forEach(([k, a, b], i) => { const x = i % 8 * 512, y = Math.floor(i / 8) * 78; if (y + 78 > 4096) { console.warn('sign sheet full:', k); return; } drawSign(A[1], x, y, 512, 78, a, b, r); cells[k] = { t: 0, uv: [x / 4096, 1 - (y + 76) / 4096, (x + 512) / 4096, 1 - (y + 2) / 4096], kind: k[0] === '*' ? { sweets: 'sweets', chai: 'sweets', dhaba: 'sweets', music: 'electronics' }[k.slice(1)] || k.slice(1) : kindOf(k) }; });
   GEN.forEach(([a, b, k], i) => { const x = i % 4 * 512, y = Math.floor(i / 4) * 96; drawSign(B[1], x, y, 512, 96, a, b, r); gen.push({ t: 1, uv: [x / 2048, 1 - (y + 94) / 2048, (x + 512) / 2048, 1 - (y + 2) / 2048], kind: k }); });
   return { tex: [tex(A[0]), tex(B[0])], cells, gen };
@@ -67,7 +68,7 @@ export function shopAtlas() {
 }
 /** One-off board texture for landmarks. */
 export function board(lines, bg, fg, w = 1024, h = 256) {
-  const [c, g] = canvas(w, h); g.fillStyle = bg; g.fillRect(0, 0, w, h); g.strokeStyle = fg; g.lineWidth = 8; g.strokeRect(10, 10, w - 20, h - 20); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; const n = lines.length;
+  const [c, g] = canvas(w * SHEET.k, h * SHEET.k); g.scale(SHEET.k, SHEET.k); g.fillStyle = bg; g.fillRect(0, 0, w, h); g.strokeStyle = fg; g.lineWidth = 8; g.strokeRect(10, 10, w - 20, h - 20); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; const n = lines.length;
   lines.forEach((t, i) => { const px = n === 1 ? h * .46 : i ? h * .2 : h * .36, y = n === 1 ? h * .55 : i ? h * .8 : h * .42; g.font = `800 ${px}px ${HI}`; const m = g.measureText(t).width; if (m > w - 60) g.font = `800 ${px * (w - 60) / m}px ${HI}`; g.fillText(t, w / 2, y); }); return tex(c);
 }
 export { canvas, tex };

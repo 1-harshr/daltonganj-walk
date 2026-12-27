@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { SHEET } from './lean.js';
 import { Geo, rgb } from './lib.js';
 import { HI } from './signs.js';
 import { applySpots, buildSpots, SPOT_LOOK, SPOT_SHOPS } from './spots.js';
@@ -53,7 +54,7 @@ export class Real {
   constructor(w, scene, life) {
     this.w = w; this.life = life; this.g = {}; this.B = []; this.G = (n) => this.g[n] ??= new Geo();
     this.clock(19.4, -9.4); this.market(); this.shrine(); this.umbrellas(); this.panch(); this.stationRoad(); this.mgRoad(); this.kutchery(); this.busRoad(); this.nh39(); this.walls(); this.redma(); this.hospitalRoad(); buildSpots(this);
-    for (const n in this.g) { const m = this.g[n].mesh(w.m[n]); if (m) { m.updateMatrixWorld(true); scene.add(m); } } this.boards(scene);
+    for (const n in this.g) { const m = this.g[n].mesh(w.m[n]); if (m) { m.updateMatrixWorld(true); scene.add(m); } } this.boards(scene); this.g = {}; this.B = [];
   }
   /** Is a circle clear of roads and buildings? */
   free(x, z, r) { const R = this.w.road; for (let i = -r; i <= r; i += .8) for (let j = -r; j <= r; j += .8) if (i * i + j * j <= r * r && !R.open(x + i, z + j, -1, .3)) return false; return true; }
@@ -66,9 +67,9 @@ export class Real {
   /** Free-standing hoarding on a steel frame. */
   hoarding(x, z, a, W, H, y, bg, fg, t, s) { const p = this.spot(x, z, .6, 10); if (!p) return; [x, z] = p; const F = this.G('flat'), c = Math.cos(a), n = Math.sin(a), at = (u, v) => [x + c * u + n * v, z - n * u + c * v]; for (const u of [-W / 2 + .3, 0, W / 2 - .3]) { const [X, Z] = at(u, -.12); F.box(X, 0, Z, .1, y + H, .1, STEEL, a); } for (const h of [y, y + H / 2, y + H - .1]) { const [X, Z] = at(0, -.12); F.box(X, h, Z, W, .08, .08, STEEL, a); } for (const f of [0, 1]) { const [X, Z] = at(0, f ? -.2 : .02); this.B.push({ x: X, z: Z, y, W, H, a: a + f * Math.PI, bg, fg, t, s }); } this.w.boxWall(x, z, .4, .4, a); }
   boards(scene) {
-    const cw = 512, ch = 192, C = 4, rows = Math.ceil(this.B.length / C), c = document.createElement('canvas'); c.width = cw * C; c.height = ch * rows; const g = c.getContext('2d'), geo = new Geo();
+    const cw = 512, ch = 192, C = 4, rows = Math.ceil(this.B.length / C), sw = cw * C, sh = ch * rows, c = document.createElement('canvas'); c.width = sw * SHEET.k; c.height = sh * SHEET.k; const g = c.getContext('2d'), geo = new Geo(); g.scale(SHEET.k, SHEET.k);
     this.B.forEach((b, i) => { const x = i % C * cw, y = Math.floor(i / C) * ch; g.fillStyle = b.bg; g.fillRect(x, y, cw, ch); g.strokeStyle = b.fg; g.lineWidth = 5; g.strokeRect(x + 8, y + 8, cw - 16, ch - 16); g.fillStyle = b.fg; g.textAlign = 'center'; g.textBaseline = 'middle'; const asp = (b.W / b.H) / (cw / ch), put = (t, px, cy) => { g.save(); g.translate(x + cw / 2, cy); g.font = `800 ${px}px ${HI}`; const sx = Math.min(1 / asp, (cw - 44) / g.measureText(t).width); g.scale(sx, 1); g.fillText(t, 0, 0); g.restore(); }; if (b.s) { put(b.t, 84, y + 78); put(b.s, 40, y + 152); } else put(b.t, 92, y + 104);
-      const s = Math.sin(b.a), k = Math.cos(b.a), P = (u, v) => [b.x + k * u, v, b.z - s * u], u0 = x / c.width, u1 = (x + cw) / c.width, v1 = 1 - y / c.height, v0 = 1 - (y + ch) / c.height; geo.quad(P(-b.W / 2, b.y), P(b.W / 2, b.y), P(b.W / 2, b.y + b.H), P(-b.W / 2, b.y + b.H), [u0, v0, u1, v1], W1); });
+      const s = Math.sin(b.a), k = Math.cos(b.a), P = (u, v) => [b.x + k * u, v, b.z - s * u], u0 = x / sw, u1 = (x + cw) / sw, v1 = 1 - y / sh, v0 = 1 - (y + ch) / sh; geo.quad(P(-b.W / 2, b.y), P(b.W / 2, b.y), P(b.W / 2, b.y + b.H), P(-b.W / 2, b.y + b.H), [u0, v0, u1, v1], W1); });
     if (!this.B.length) return; const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 8; const m = geo.mesh(new T.MeshStandardMaterial({ map: t, emissiveMap: t, emissive: 0x2a2a2a, roughness: .7, vertexColors: true })); m.updateMatrixWorld(true); scene.add(m);
   }
   /** Chhahmuhan's white concrete tower in its railed garden. */

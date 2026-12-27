@@ -1,4 +1,5 @@
 import * as T from 'three';
+import { packed } from './lean.js';
 export const rng = (s) => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 export const pick = (r, a) => a[Math.floor(r() * a.length)];
 export const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -8,9 +9,18 @@ const _c = new T.Color(), cc = new Map();
 /** sRGB hex -> linear rgb triple, cached. */
 export const rgb = (h) => { let v = cc.get(h); if (!v) { _c.set(h); v = [_c.r, _c.g, _c.b]; cc.set(h, v); } return v; };
 /** Growable mesh buffer. Quads are given bottom-left, bottom-right, top-right, top-left as seen from outside. */
+/** Hand a finished buffer's memory back at once. Left to the browser, it can stay in use for as long as the game runs. */
+export const release = (a) => { try { a?.buffer?.transfer?.(0); } catch { } };
+/** A growing list of numbers whose memory can be handed back. */
+class Run {
+  constructor(A) { this.a = new A(0); this.length = 0; }
+  push(...v) { const n = this.length + v.length; if (n > this.a.length) { const o = this.a, A = o.constructor, z = Math.max(n, o.length * 2, 96); if (o.buffer.transfer) this.a = new A(o.buffer.transfer(z * A.BYTES_PER_ELEMENT)); else (this.a = new A(z)).set(o); } for (let i = 0, k = this.length; i < v.length; i++) this.a[k + i] = v[i]; this.length = n; }
+  get list() { return this.a.slice(0, this.length); }
+}
 export class Geo {
-  constructor() { this.p = []; this.n = []; this.u = []; this.c = []; this.i = []; }
-  get size() { return this.i.length; }
+  constructor() { this.p = new Run(Float32Array); this.n = new Run(Float32Array); this.u = new Run(Float32Array); this.c = new Run(Float32Array); this.i = new Run(Uint32Array); }
+  free() { for (const k of ['p', 'n', 'u', 'c', 'i']) { release(this[k].a); this[k] = null; } }
+  get size() { return this.i?.length || 0; }
   v(x, y, z, nx, ny, nz, u, v, c, k = 1) { this.p.push(x, y, z); this.n.push(nx, ny, nz); this.u.push(u, v); this.c.push(c[0] * k, c[1] * k, c[2] * k); return this.p.length / 3 - 1; }
   quad(a, b, c, d, uv, col, ao = 1) {
     const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2], vx = d[0] - a[0], vy = d[1] - a[1], vz = d[2] - a[2];
@@ -43,8 +53,8 @@ export class Geo {
     for (const [a, c, d] of f) { const A = all[a], B = all[c], D = all[d], w = (B.x - A.x) * (D.y - A.y) - (B.y - A.y) * (D.x - A.x); w > 0 ? this.i.push(b + a, b + d, b + c) : this.i.push(b + a, b + c, b + d); }
   }
   mesh(mat, o = {}) {
-    if (!this.i.length) return null; const g = new T.BufferGeometry();
-    g.setAttribute('position', new T.Float32BufferAttribute(this.p, 3)); g.setAttribute('normal', new T.Float32BufferAttribute(this.n, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(this.u, 2)); g.setAttribute('color', new T.Float32BufferAttribute(this.c, 3)); g.setIndex(this.i);
+    if (!this.i.length) return null; const g = mat ? packed(this) : new T.BufferGeometry();
+    if (!mat) { g.setAttribute('position', new T.Float32BufferAttribute(this.p.list, 3)); g.setAttribute('normal', new T.Float32BufferAttribute(this.n.list, 3)); g.setAttribute('uv', new T.Float32BufferAttribute(this.u.list, 2)); g.setAttribute('color', new T.Float32BufferAttribute(this.c.list, 3)); g.setIndex(Array.from(this.i.list)); }
     const m = new T.Mesh(g, mat); m.castShadow = o.cast ?? true; m.receiveShadow = o.recv ?? true; m.renderOrder = o.order ?? 0; m.matrixAutoUpdate = false; return m;
   }
 }
